@@ -1,0 +1,2989 @@
+{
+  "size": {
+    "rows": 15,
+    "cols": 15
+  },
+  "grid": [
+    [
+      {
+        "index": 0,
+        "row": 0,
+        "col": 0,
+        "answer": "C",
+        "label": "1",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "col": 1,
+        "answer": "O",
+        "label": "2",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 2,
+        "row": 0,
+        "col": 2,
+        "answer": "A",
+        "label": "3",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 3,
+        "row": 0,
+        "col": 3,
+        "answer": "S",
+        "label": "4",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 4,
+        "row": 0,
+        "col": 4,
+        "answer": "T",
+        "label": "5",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 5,
+        "row": 0,
+        "col": 5,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 6,
+        "row": 0,
+        "col": 6,
+        "answer": "A",
+        "label": "6",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 7,
+        "row": 0,
+        "col": 7,
+        "answer": "B",
+        "label": "7",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 8,
+        "row": 0,
+        "col": 8,
+        "answer": "B",
+        "label": "8",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 9,
+        "row": 0,
+        "col": 9,
+        "answer": "A",
+        "label": "9",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 10,
+        "row": 0,
+        "col": 10,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 11,
+        "row": 0,
+        "col": 11,
+        "answer": "G",
+        "label": "10",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 12,
+        "row": 0,
+        "col": 12,
+        "answer": "A",
+        "label": "11",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 13,
+        "row": 0,
+        "col": 13,
+        "answer": "P",
+        "label": "12",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 14,
+        "row": 0,
+        "col": 14,
+        "answer": "S",
+        "label": "13",
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 15,
+        "row": 1,
+        "col": 0,
+        "answer": "O",
+        "label": "14",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 16,
+        "row": 1,
+        "col": 1,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 17,
+        "row": 1,
+        "col": 2,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 18,
+        "row": 1,
+        "col": 3,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 19,
+        "row": 1,
+        "col": 4,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 20,
+        "row": 1,
+        "col": 5,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 21,
+        "row": 1,
+        "col": 6,
+        "answer": "F",
+        "label": "15",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 22,
+        "row": 1,
+        "col": 7,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 23,
+        "row": 1,
+        "col": 8,
+        "answer": "B",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 24,
+        "row": 1,
+        "col": 9,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 25,
+        "row": 1,
+        "col": 10,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 26,
+        "row": 1,
+        "col": 11,
+        "answer": "A",
+        "label": "16",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 27,
+        "row": 1,
+        "col": 12,
+        "answer": "M",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 28,
+        "row": 1,
+        "col": 13,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 29,
+        "row": 1,
+        "col": 14,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 30,
+        "row": 2,
+        "col": 0,
+        "answer": "C",
+        "label": "17",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 31,
+        "row": 2,
+        "col": 1,
+        "answer": "H",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 32,
+        "row": 2,
+        "col": 2,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 33,
+        "row": 2,
+        "col": 3,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 34,
+        "row": 2,
+        "col": 4,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 35,
+        "row": 2,
+        "col": 5,
+        "answer": "F",
+        "label": "18",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 36,
+        "row": 2,
+        "col": 6,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 37,
+        "row": 2,
+        "col": 7,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 38,
+        "row": 2,
+        "col": 8,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 39,
+        "row": 2,
+        "col": 9,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 40,
+        "row": 2,
+        "col": 10,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 41,
+        "row": 2,
+        "col": 11,
+        "answer": "L",
+        "label": "19",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 42,
+        "row": 2,
+        "col": 12,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 43,
+        "row": 2,
+        "col": 13,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 44,
+        "row": 2,
+        "col": 14,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 45,
+        "row": 3,
+        "col": 0,
+        "answer": "O",
+        "label": "20",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 46,
+        "row": 3,
+        "col": 1,
+        "answer": "U",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 47,
+        "row": 3,
+        "col": 2,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 48,
+        "row": 3,
+        "col": 3,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 49,
+        "row": 3,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 50,
+        "row": 3,
+        "col": 5,
+        "answer": "L",
+        "label": "21",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 51,
+        "row": 3,
+        "col": 6,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 52,
+        "row": 3,
+        "col": 7,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 53,
+        "row": 3,
+        "col": 8,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 54,
+        "row": 3,
+        "col": 9,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 55,
+        "row": 3,
+        "col": 10,
+        "answer": "I",
+        "label": "22",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 56,
+        "row": 3,
+        "col": 11,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 57,
+        "row": 3,
+        "col": 12,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 58,
+        "row": 3,
+        "col": 13,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 59,
+        "row": 3,
+        "col": 14,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 60,
+        "row": 4,
+        "col": 0,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 61,
+        "row": 4,
+        "col": 1,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 62,
+        "row": 4,
+        "col": 2,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 63,
+        "row": 4,
+        "col": 3,
+        "answer": "B",
+        "label": "23",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 64,
+        "row": 4,
+        "col": 4,
+        "answer": "R",
+        "label": "24",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 65,
+        "row": 4,
+        "col": 5,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 66,
+        "row": 4,
+        "col": 6,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 67,
+        "row": 4,
+        "col": 7,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 68,
+        "row": 4,
+        "col": 8,
+        "answer": "B",
+        "label": "25",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 69,
+        "row": 4,
+        "col": 9,
+        "answer": "Y",
+        "label": "26",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 70,
+        "row": 4,
+        "col": 10,
+        "answer": "B",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 71,
+        "row": 4,
+        "col": 11,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 72,
+        "row": 4,
+        "col": 12,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 73,
+        "row": 4,
+        "col": 13,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 74,
+        "row": 4,
+        "col": 14,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 75,
+        "row": 5,
+        "col": 0,
+        "answer": "I",
+        "label": "27",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 76,
+        "row": 5,
+        "col": 1,
+        "answer": "T",
+        "label": "28",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 77,
+        "row": 5,
+        "col": 2,
+        "answer": "S",
+        "label": "29",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 78,
+        "row": 5,
+        "col": 3,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 79,
+        "row": 5,
+        "col": 4,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 80,
+        "row": 5,
+        "col": 5,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 81,
+        "row": 5,
+        "col": 6,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 82,
+        "row": 5,
+        "col": 7,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 83,
+        "row": 5,
+        "col": 8,
+        "answer": "L",
+        "label": "30",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 84,
+        "row": 5,
+        "col": 9,
+        "answer": "U",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 85,
+        "row": 5,
+        "col": 10,
+        "answer": "M",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 86,
+        "row": 5,
+        "col": 11,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 87,
+        "row": 5,
+        "col": 12,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 88,
+        "row": 5,
+        "col": 13,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 89,
+        "row": 5,
+        "col": 14,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      }
+    ],
+    [
+      {
+        "index": 90,
+        "row": 6,
+        "col": 0,
+        "answer": "N",
+        "label": "31",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 91,
+        "row": 6,
+        "col": 1,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 92,
+        "row": 6,
+        "col": 2,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 93,
+        "row": 6,
+        "col": 3,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 94,
+        "row": 6,
+        "col": 4,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 95,
+        "row": 6,
+        "col": 5,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 96,
+        "row": 6,
+        "col": 6,
+        "answer": "S",
+        "label": "32",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 97,
+        "row": 6,
+        "col": 7,
+        "answer": "C",
+        "label": "33",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 98,
+        "row": 6,
+        "col": 8,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 99,
+        "row": 6,
+        "col": 9,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 100,
+        "row": 6,
+        "col": 10,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 101,
+        "row": 6,
+        "col": 11,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 102,
+        "row": 6,
+        "col": 12,
+        "answer": "Y",
+        "label": "34",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 103,
+        "row": 6,
+        "col": 13,
+        "answer": "R",
+        "label": "35",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 104,
+        "row": 6,
+        "col": 14,
+        "answer": "S",
+        "label": "36",
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 105,
+        "row": 7,
+        "col": 0,
+        "answer": "C",
+        "label": "37",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 106,
+        "row": 7,
+        "col": 1,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 107,
+        "row": 7,
+        "col": 2,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 108,
+        "row": 7,
+        "col": 3,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 109,
+        "row": 7,
+        "col": 4,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 110,
+        "row": 7,
+        "col": 5,
+        "answer": "I",
+        "label": "38",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 111,
+        "row": 7,
+        "col": 6,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 112,
+        "row": 7,
+        "col": 7,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 113,
+        "row": 7,
+        "col": 8,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 114,
+        "row": 7,
+        "col": 9,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 115,
+        "row": 7,
+        "col": 10,
+        "answer": "I",
+        "label": "39",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 116,
+        "row": 7,
+        "col": 11,
+        "answer": "C",
+        "label": "40",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 117,
+        "row": 7,
+        "col": 12,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 118,
+        "row": 7,
+        "col": 13,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 119,
+        "row": 7,
+        "col": 14,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 120,
+        "row": 8,
+        "col": 0,
+        "answer": "A",
+        "label": "41",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 121,
+        "row": 8,
+        "col": 1,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 122,
+        "row": 8,
+        "col": 2,
+        "answer": "P",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 123,
+        "row": 8,
+        "col": 3,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 124,
+        "row": 8,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 125,
+        "row": 8,
+        "col": 5,
+        "answer": "H",
+        "label": "42",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 126,
+        "row": 8,
+        "col": 6,
+        "answer": "U",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 127,
+        "row": 8,
+        "col": 7,
+        "answer": "G",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 128,
+        "row": 8,
+        "col": 8,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 129,
+        "row": 8,
+        "col": 9,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 130,
+        "row": 8,
+        "col": 10,
+        "answer": "M",
+        "label": "43",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 131,
+        "row": 8,
+        "col": 11,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 132,
+        "row": 8,
+        "col": 12,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 133,
+        "row": 8,
+        "col": 13,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 134,
+        "row": 8,
+        "col": 14,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 135,
+        "row": 9,
+        "col": 0,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 136,
+        "row": 9,
+        "col": 1,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 137,
+        "row": 9,
+        "col": 2,
+        "answer": "S",
+        "label": "44",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 138,
+        "row": 9,
+        "col": 3,
+        "answer": "A",
+        "label": "45",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 139,
+        "row": 9,
+        "col": 4,
+        "answer": "T",
+        "label": "46",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 140,
+        "row": 9,
+        "col": 5,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 141,
+        "row": 9,
+        "col": 6,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 142,
+        "row": 9,
+        "col": 7,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 143,
+        "row": 9,
+        "col": 8,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 144,
+        "row": 9,
+        "col": 9,
+        "answer": "M",
+        "label": "47",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 145,
+        "row": 9,
+        "col": 10,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 146,
+        "row": 9,
+        "col": 11,
+        "answer": "P",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 147,
+        "row": 9,
+        "col": 12,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 148,
+        "row": 9,
+        "col": 13,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 149,
+        "row": 9,
+        "col": 14,
+        "answer": "P",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 150,
+        "row": 10,
+        "col": 0,
+        "answer": "P",
+        "label": "48",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 151,
+        "row": 10,
+        "col": 1,
+        "answer": "I",
+        "label": "49",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 152,
+        "row": 10,
+        "col": 2,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 153,
+        "row": 10,
+        "col": 3,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 154,
+        "row": 10,
+        "col": 4,
+        "answer": "U",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 155,
+        "row": 10,
+        "col": 5,
+        "answer": "P",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 156,
+        "row": 10,
+        "col": 6,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 157,
+        "row": 10,
+        "col": 7,
+        "answer": "T",
+        "label": "50",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 158,
+        "row": 10,
+        "col": 8,
+        "answer": "I",
+        "label": "51",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 159,
+        "row": 10,
+        "col": 9,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 160,
+        "row": 10,
+        "col": 10,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 161,
+        "row": 10,
+        "col": 11,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 162,
+        "row": 10,
+        "col": 12,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 163,
+        "row": 10,
+        "col": 13,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 164,
+        "row": 10,
+        "col": 14,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      }
+    ],
+    [
+      {
+        "index": 165,
+        "row": 11,
+        "col": 0,
+        "answer": "A",
+        "label": "52",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 166,
+        "row": 11,
+        "col": 1,
+        "answer": "D",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 167,
+        "row": 11,
+        "col": 2,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 168,
+        "row": 11,
+        "col": 3,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 169,
+        "row": 11,
+        "col": 4,
+        "answer": "B",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 170,
+        "row": 11,
+        "col": 5,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 171,
+        "row": 11,
+        "col": 6,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 172,
+        "row": 11,
+        "col": 7,
+        "answer": "E",
+        "label": "53",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 173,
+        "row": 11,
+        "col": 8,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 174,
+        "row": 11,
+        "col": 9,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 175,
+        "row": 11,
+        "col": 10,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 176,
+        "row": 11,
+        "col": 11,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 177,
+        "row": 11,
+        "col": 12,
+        "answer": "W",
+        "label": "54",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 178,
+        "row": 11,
+        "col": 13,
+        "answer": "A",
+        "label": "55",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 179,
+        "row": 11,
+        "col": 14,
+        "answer": "S",
+        "label": "56",
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 180,
+        "row": 12,
+        "col": 0,
+        "answer": "D",
+        "label": "57",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 181,
+        "row": 12,
+        "col": 1,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 182,
+        "row": 12,
+        "col": 2,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 183,
+        "row": 12,
+        "col": 3,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 184,
+        "row": 12,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 185,
+        "row": 12,
+        "col": 5,
+        "answer": "G",
+        "label": "58",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 186,
+        "row": 12,
+        "col": 6,
+        "answer": "E",
+        "label": "59",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 187,
+        "row": 12,
+        "col": 7,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 188,
+        "row": 12,
+        "col": 8,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 189,
+        "row": 12,
+        "col": 9,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 190,
+        "row": 12,
+        "col": 10,
+        "answer": "H",
+        "label": "60",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 191,
+        "row": 12,
+        "col": 11,
+        "answer": "E",
+        "label": "61",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 192,
+        "row": 12,
+        "col": 12,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 193,
+        "row": 12,
+        "col": 13,
+        "answer": "C",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 194,
+        "row": 12,
+        "col": 14,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 195,
+        "row": 13,
+        "col": 0,
+        "answer": "M",
+        "label": "62",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 196,
+        "row": 13,
+        "col": 1,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 197,
+        "row": 13,
+        "col": 2,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 198,
+        "row": 13,
+        "col": 3,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 199,
+        "row": 13,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 200,
+        "row": 13,
+        "col": 5,
+        "answer": "P",
+        "label": "63",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 201,
+        "row": 13,
+        "col": 6,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 202,
+        "row": 13,
+        "col": 7,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 203,
+        "row": 13,
+        "col": 8,
+        "answer": "M",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 204,
+        "row": 13,
+        "col": 9,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 205,
+        "row": 13,
+        "col": 10,
+        "answer": "B",
+        "label": "64",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 206,
+        "row": 13,
+        "col": 11,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 207,
+        "row": 13,
+        "col": 12,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 208,
+        "row": 13,
+        "col": 13,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 209,
+        "row": 13,
+        "col": 14,
+        "answer": "Y",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 210,
+        "row": 14,
+        "col": 0,
+        "answer": "A",
+        "label": "65",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 211,
+        "row": 14,
+        "col": 1,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 212,
+        "row": 14,
+        "col": 2,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 213,
+        "row": 14,
+        "col": 3,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 214,
+        "row": 14,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 215,
+        "row": 14,
+        "col": 5,
+        "answer": "S",
+        "label": "66",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 216,
+        "row": 14,
+        "col": 6,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 217,
+        "row": 14,
+        "col": 7,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 218,
+        "row": 14,
+        "col": 8,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 219,
+        "row": 14,
+        "col": 9,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 220,
+        "row": 14,
+        "col": 10,
+        "answer": "O",
+        "label": "67",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 221,
+        "row": 14,
+        "col": 11,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 222,
+        "row": 14,
+        "col": 12,
+        "answer": "D",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 223,
+        "row": 14,
+        "col": 13,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 224,
+        "row": 14,
+        "col": 14,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "number": 1,
+        "clue": "\"The ___ is clear!\"",
+        "answer": "COAST",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "number": 6,
+        "clue": "\"Mamma Mia\" group",
+        "answer": "ABBA",
+        "cells": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "number": 10,
+        "clue": "Spaces, as between teeth",
+        "answer": "GAPS",
+        "cells": [
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "number": 14,
+        "clue": "Author Joyce Carol ___",
+        "answer": "OATES",
+        "cells": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "number": 15,
+        "clue": "Devices for keyless entry",
+        "answer": "FOBS",
+        "cells": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "number": 16,
+        "clue": "Amo, amas, ___",
+        "answer": "AMAT",
+        "cells": [
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "number": 17,
+        "clue": "\"Sleepless in Seattle\" or \"Legally Blonde,\" informally",
+        "answer": "CHICKFLICK",
+        "cells": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "number": 19,
+        "clue": "Actress Dunham or Waithe",
+        "answer": "LENA",
+        "cells": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "number": 20,
+        "clue": "Call from an ump",
+        "answer": "OUT",
+        "cells": [
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "number": 21,
+        "clue": "Group of connected PCs",
+        "answer": "LAN",
+        "cells": [
+          50,
+          51,
+          52
+        ]
+      },
+      {
+        "number": 22,
+        "clue": "Like some columns and bonds",
+        "answer": "IONIC",
+        "cells": [
+          55,
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "number": 23,
+        "clue": "Methodical way for something to be built",
+        "answer": "BRICKBYBRICK",
+        "cells": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      },
+      {
+        "number": 27,
+        "clue": "\"This place is fire\"",
+        "answer": "ITSLIT",
+        "cells": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ]
+      },
+      {
+        "number": 30,
+        "clue": "Sidney who directed \"12 Angry Men\" and \"The Wiz\"",
+        "answer": "LUMET",
+        "cells": [
+          83,
+          84,
+          85,
+          86,
+          87
+        ]
+      },
+      {
+        "number": 31,
+        "clue": "Japanese camera giant",
+        "answer": "NIKON",
+        "cells": [
+          90,
+          91,
+          92,
+          93,
+          94
+        ]
+      },
+      {
+        "number": 32,
+        "clue": "\"The Lion King\" villain",
+        "answer": "SCAR",
+        "cells": [
+          96,
+          97,
+          98,
+          99
+        ]
+      },
+      {
+        "number": 34,
+        "clue": "Soph., jr. and sr.",
+        "answer": "YRS",
+        "cells": [
+          102,
+          103,
+          104
+        ]
+      },
+      {
+        "number": 37,
+        "clue": "Slogan encouraging the use of seatbelts",
+        "answer": "CLICKITORTICKET",
+        "cells": [
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119
+        ]
+      },
+      {
+        "number": 41,
+        "clue": "Swiss peak",
+        "answer": "ALP",
+        "cells": [
+          120,
+          121,
+          122
+        ]
+      },
+      {
+        "number": 42,
+        "clue": "Enormous",
+        "answer": "HUGE",
+        "cells": [
+          125,
+          126,
+          127,
+          128
+        ]
+      },
+      {
+        "number": 43,
+        "clue": "New England state with the slogan \"The Way Life Should Be\"",
+        "answer": "MAINE",
+        "cells": [
+          130,
+          131,
+          132,
+          133,
+          134
+        ]
+      },
+      {
+        "number": 44,
+        "clue": "Used, as a chair",
+        "answer": "SATON",
+        "cells": [
+          137,
+          138,
+          139,
+          140,
+          141
+        ]
+      },
+      {
+        "number": 47,
+        "clue": "Shaggy hairstyle",
+        "answer": "MOPTOP",
+        "cells": [
+          144,
+          145,
+          146,
+          147,
+          148,
+          149
+        ]
+      },
+      {
+        "number": 48,
+        "clue": "Simple game requiring steady hands",
+        "answer": "PICKUPSTICKS",
+        "cells": [
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ]
+      },
+      {
+        "number": 52,
+        "clue": "Improvise, as a speech",
+        "answer": "ADLIB",
+        "cells": [
+          165,
+          166,
+          167,
+          168,
+          169
+        ]
+      },
+      {
+        "number": 53,
+        "clue": "When a plane is due, for short",
+        "answer": "ETA",
+        "cells": [
+          172,
+          173,
+          174
+        ]
+      },
+      {
+        "number": 54,
+        "clue": "Used to be",
+        "answer": "WAS",
+        "cells": [
+          177,
+          178,
+          179
+        ]
+      },
+      {
+        "number": 57,
+        "clue": "College figure",
+        "answer": "DEAN",
+        "cells": [
+          180,
+          181,
+          182,
+          183
+        ]
+      },
+      {
+        "number": 58,
+        "clue": "Suddenly feels repulsed by a romantic partner \u2026 or a hint to 17-, 23-, 37- and 48-Across",
+        "answer": "GETSTHEICK",
+        "cells": [
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194
+        ]
+      },
+      {
+        "number": 62,
+        "clue": "Pole on a sailboat",
+        "answer": "MAST",
+        "cells": [
+          195,
+          196,
+          197,
+          198
+        ]
+      },
+      {
+        "number": 63,
+        "clue": "Tradition for many high school seniors",
+        "answer": "PROM",
+        "cells": [
+          200,
+          201,
+          202,
+          203
+        ]
+      },
+      {
+        "number": 64,
+        "clue": "Fasten, as a ship's rope",
+        "answer": "BELAY",
+        "cells": [
+          205,
+          206,
+          207,
+          208,
+          209
+        ]
+      },
+      {
+        "number": 65,
+        "clue": "In addition",
+        "answer": "ALSO",
+        "cells": [
+          210,
+          211,
+          212,
+          213
+        ]
+      },
+      {
+        "number": 66,
+        "clue": "Levelheaded",
+        "answer": "SANE",
+        "cells": [
+          215,
+          216,
+          217,
+          218
+        ]
+      },
+      {
+        "number": 67,
+        "clue": "\"Goodie\" on classic radio",
+        "answer": "OLDIE",
+        "cells": [
+          220,
+          221,
+          222,
+          223,
+          224
+        ]
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "2017 Pixar film set in Mexico",
+        "answer": "COCO",
+        "cells": [
+          0,
+          15,
+          30,
+          45
+        ]
+      },
+      {
+        "number": 2,
+        "clue": "Third-largest Hawaiian island",
+        "answer": "OAHU",
+        "cells": [
+          1,
+          16,
+          31,
+          46
+        ]
+      },
+      {
+        "number": 3,
+        "clue": "Going ___ (fighting)",
+        "answer": "ATIT",
+        "cells": [
+          2,
+          17,
+          32,
+          47
+        ]
+      },
+      {
+        "number": 4,
+        "clue": "Part of a min.",
+        "answer": "SEC",
+        "cells": [
+          3,
+          18,
+          33
+        ]
+      },
+      {
+        "number": 5,
+        "clue": "Chiding sound",
+        "answer": "TSK",
+        "cells": [
+          4,
+          19,
+          34
+        ]
+      },
+      {
+        "number": 6,
+        "clue": "Insurance company whose mascot is a duck",
+        "answer": "AFLAC",
+        "cells": [
+          6,
+          21,
+          36,
+          51,
+          66
+        ]
+      },
+      {
+        "number": 7,
+        "clue": "Sound effect for a bop on the head",
+        "answer": "BOINK",
+        "cells": [
+          7,
+          22,
+          37,
+          52,
+          67
+        ]
+      },
+      {
+        "number": 8,
+        "clue": "Eng. channel",
+        "answer": "BBC",
+        "cells": [
+          8,
+          23,
+          38
+        ]
+      },
+      {
+        "number": 9,
+        "clue": "Request",
+        "answer": "ASK",
+        "cells": [
+          9,
+          24,
+          39
+        ]
+      },
+      {
+        "number": 10,
+        "clue": "Aplenty",
+        "answer": "GALORE",
+        "cells": [
+          11,
+          26,
+          41,
+          56,
+          71,
+          86
+        ]
+      },
+      {
+        "number": 11,
+        "clue": "Bag of hotel room freebies, say",
+        "answer": "AMENITYKIT",
+        "cells": [
+          12,
+          27,
+          42,
+          57,
+          72,
+          87,
+          102,
+          117,
+          132,
+          147
+        ]
+      },
+      {
+        "number": 12,
+        "clue": "Feel a suddenly overwhelming fear",
+        "answer": "PANIC",
+        "cells": [
+          13,
+          28,
+          43,
+          58,
+          73
+        ]
+      },
+      {
+        "number": 13,
+        "clue": "Serving of pancakes",
+        "answer": "STACK",
+        "cells": [
+          14,
+          29,
+          44,
+          59,
+          74
+        ]
+      },
+      {
+        "number": 18,
+        "clue": "Move like a fairy",
+        "answer": "FLIT",
+        "cells": [
+          35,
+          50,
+          65,
+          80
+        ]
+      },
+      {
+        "number": 22,
+        "clue": "Tech giant founded in 1911",
+        "answer": "IBM",
+        "cells": [
+          55,
+          70,
+          85
+        ]
+      },
+      {
+        "number": 23,
+        "clue": "Voting group",
+        "answer": "BLOC",
+        "cells": [
+          63,
+          78,
+          93,
+          108
+        ]
+      },
+      {
+        "number": 24,
+        "clue": "Skating locale",
+        "answer": "RINK",
+        "cells": [
+          64,
+          79,
+          94,
+          109
+        ]
+      },
+      {
+        "number": 25,
+        "clue": "Play loudly, as from a speaker",
+        "answer": "BLARE",
+        "cells": [
+          68,
+          83,
+          98,
+          113,
+          128
+        ]
+      },
+      {
+        "number": 26,
+        "clue": "Traditional circular dwelling",
+        "answer": "YURT",
+        "cells": [
+          69,
+          84,
+          99,
+          114
+        ]
+      },
+      {
+        "number": 27,
+        "clue": "Ancient Peruvian",
+        "answer": "INCA",
+        "cells": [
+          75,
+          90,
+          105,
+          120
+        ]
+      },
+      {
+        "number": 28,
+        "clue": "Cash drawer",
+        "answer": "TILL",
+        "cells": [
+          76,
+          91,
+          106,
+          121
+        ]
+      },
+      {
+        "number": 29,
+        "clue": "Plays hooky",
+        "answer": "SKIPSCLASS",
+        "cells": [
+          77,
+          92,
+          107,
+          122,
+          137,
+          152,
+          167,
+          182,
+          197,
+          212
+        ]
+      },
+      {
+        "number": 32,
+        "clue": "Shocks into silence",
+        "answer": "STUNS",
+        "cells": [
+          96,
+          111,
+          126,
+          141,
+          156
+        ]
+      },
+      {
+        "number": 33,
+        "clue": "Part of a gearwheel",
+        "answer": "COG",
+        "cells": [
+          97,
+          112,
+          127
+        ]
+      },
+      {
+        "number": 35,
+        "clue": "Nevada city near Lake Tahoe",
+        "answer": "RENO",
+        "cells": [
+          103,
+          118,
+          133,
+          148
+        ]
+      },
+      {
+        "number": 36,
+        "clue": "Bit of a staircase",
+        "answer": "STEP",
+        "cells": [
+          104,
+          119,
+          134,
+          149
+        ]
+      },
+      {
+        "number": 38,
+        "clue": "Flapjack franchise",
+        "answer": "IHOP",
+        "cells": [
+          110,
+          125,
+          140,
+          155
+        ]
+      },
+      {
+        "number": 39,
+        "clue": "Reassurance after a loud crash, say",
+        "answer": "IMOK",
+        "cells": [
+          115,
+          130,
+          145,
+          160
+        ]
+      },
+      {
+        "number": 40,
+        "clue": "Puts a limit on",
+        "answer": "CAPS",
+        "cells": [
+          116,
+          131,
+          146,
+          161
+        ]
+      },
+      {
+        "number": 45,
+        "clue": "Resembling",
+        "answer": "AKINTO",
+        "cells": [
+          138,
+          153,
+          168,
+          183,
+          198,
+          213
+        ]
+      },
+      {
+        "number": 46,
+        "clue": "Spot for three men in a nursery rhyme",
+        "answer": "TUB",
+        "cells": [
+          139,
+          154,
+          169
+        ]
+      },
+      {
+        "number": 47,
+        "clue": "Exam for a future doc",
+        "answer": "MCAT",
+        "cells": [
+          144,
+          159,
+          174,
+          189
+        ]
+      },
+      {
+        "number": 48,
+        "clue": "Culinary personality Lakshmi",
+        "answer": "PADMA",
+        "cells": [
+          150,
+          165,
+          180,
+          195,
+          210
+        ]
+      },
+      {
+        "number": 49,
+        "clue": "Best imaginable",
+        "answer": "IDEAL",
+        "cells": [
+          151,
+          166,
+          181,
+          196,
+          211
+        ]
+      },
+      {
+        "number": 50,
+        "clue": "Wyoming's Grand ___ National Park",
+        "answer": "TETON",
+        "cells": [
+          157,
+          172,
+          187,
+          202,
+          217
+        ]
+      },
+      {
+        "number": 51,
+        "clue": "\"Hi, you know who this is\"",
+        "answer": "ITSME",
+        "cells": [
+          158,
+          173,
+          188,
+          203,
+          218
+        ]
+      },
+      {
+        "number": 54,
+        "clue": "Undomesticated",
+        "answer": "WILD",
+        "cells": [
+          177,
+          192,
+          207,
+          222
+        ]
+      },
+      {
+        "number": 55,
+        "clue": "Smoothie \"superfood\"",
+        "answer": "ACAI",
+        "cells": [
+          178,
+          193,
+          208,
+          223
+        ]
+      },
+      {
+        "number": 56,
+        "clue": "Scottish terrier breed",
+        "answer": "SKYE",
+        "cells": [
+          179,
+          194,
+          209,
+          224
+        ]
+      },
+      {
+        "number": 58,
+        "clue": "Rte. finder",
+        "answer": "GPS",
+        "cells": [
+          185,
+          200,
+          215
+        ]
+      },
+      {
+        "number": 59,
+        "clue": "Long time in history",
+        "answer": "ERA",
+        "cells": [
+          186,
+          201,
+          216
+        ]
+      },
+      {
+        "number": 60,
+        "clue": "Network for \"Succession\" and \"The Wire\"",
+        "answer": "HBO",
+        "cells": [
+          190,
+          205,
+          220
+        ]
+      },
+      {
+        "number": 61,
+        "clue": "Slithery fish",
+        "answer": "EEL",
+        "cells": [
+          191,
+          206,
+          221
+        ]
+      }
+    ]
+  }
+}

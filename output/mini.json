@@ -1,0 +1,367 @@
+{
+  "size": {
+    "rows": 5,
+    "cols": 5
+  },
+  "grid": [
+    [
+      {
+        "index": 0,
+        "row": 0,
+        "col": 0,
+        "answer": "R",
+        "label": "1",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "col": 1,
+        "answer": "O",
+        "label": "2",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 2,
+        "row": 0,
+        "col": 2,
+        "answer": "B",
+        "label": "3",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 3,
+        "row": 0,
+        "col": 3,
+        "answer": "I",
+        "label": "4",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 4,
+        "row": 0,
+        "col": 4,
+        "answer": "N",
+        "label": "5",
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 5,
+        "row": 1,
+        "col": 0,
+        "answer": "S",
+        "label": "6",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 6,
+        "row": 1,
+        "col": 1,
+        "answer": "P",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 7,
+        "row": 1,
+        "col": 2,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 8,
+        "row": 1,
+        "col": 3,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 9,
+        "row": 1,
+        "col": 4,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 10,
+        "row": 2,
+        "col": 0,
+        "answer": "V",
+        "label": "7",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 11,
+        "row": 2,
+        "col": 1,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 12,
+        "row": 2,
+        "col": 2,
+        "answer": "G",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 13,
+        "row": 2,
+        "col": 3,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 14,
+        "row": 2,
+        "col": 4,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 15,
+        "row": 3,
+        "col": 0,
+        "answer": "P",
+        "label": "8",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 16,
+        "row": 3,
+        "col": 1,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 17,
+        "row": 3,
+        "col": 2,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 18,
+        "row": 3,
+        "col": 3,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 19,
+        "row": 3,
+        "col": 4,
+        "answer": "T",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 20,
+        "row": 4,
+        "col": 0,
+        "answer": "S",
+        "label": "9",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 21,
+        "row": 4,
+        "col": 1,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 22,
+        "row": 4,
+        "col": 2,
+        "answer": "F",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 23,
+        "row": 4,
+        "col": 3,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 24,
+        "row": 4,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      }
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "number": 1,
+        "clue": "Avian symbol of spring",
+        "answer": "ROBIN",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "number": 6,
+        "clue": "Visible part of a book on a bookshelf",
+        "answer": "SPINE",
+        "cells": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "number": 7,
+        "clue": "What happens there stays there, in a saying",
+        "answer": "VEGAS",
+        "cells": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "number": 8,
+        "clue": "Ctrl+P command",
+        "answer": "PRINT",
+        "cells": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "number": 9,
+        "clue": "The bad guys in \"The Bad Guys\" often try to crack one",
+        "answer": "SAFE",
+        "cells": [
+          20,
+          21,
+          22,
+          23
+        ]
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "Says \"I'll be there\" or \"I can't make it\"",
+        "answer": "RSVPS",
+        "cells": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ]
+      },
+      {
+        "number": 2,
+        "clue": "Web browser whose logo is a red O",
+        "answer": "OPERA",
+        "cells": [
+          1,
+          6,
+          11,
+          16,
+          21
+        ]
+      },
+      {
+        "number": 3,
+        "clue": "\"That's a ___!\" (\"You're making a huge assumption!\")",
+        "answer": "BIGIF",
+        "cells": [
+          2,
+          7,
+          12,
+          17,
+          22
+        ]
+      },
+      {
+        "number": 4,
+        "clue": "Truly stupid",
+        "answer": "INANE",
+        "cells": [
+          3,
+          8,
+          13,
+          18,
+          23
+        ]
+      },
+      {
+        "number": 5,
+        "clue": "Home for a 1-Across",
+        "answer": "NEST",
+        "cells": [
+          4,
+          9,
+          14,
+          19
+        ]
+      }
+    ]
+  }
+}

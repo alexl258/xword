@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+  <title>Daily Mini Crossword</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      height: -webkit-fill-available;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      min-height: -webkit-fill-available;
+      padding: 24px 16px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 4px;
+    }
+
+    #puzzle-picker {
+      margin-top: 10px;
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+    }
+
+    #puzzle-picker button {
+      padding: 6px 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+
+    #puzzle-picker button.active {
+      background: #1a1a1a;
+      color: #fff;
+      border-color: #1a1a1a;
+    }
+
+    #assist-wrapper {
+      position: relative;
+      margin-top: 4px;
+      width: fit-content;
+    }
+
+    #assist-btn {
+      padding: 6px 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+
+    #assist-menu {
+      position: absolute;
+      bottom: calc(100% + 4px);
+      left: 0;
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      list-style: none;
+      min-width: 160px;
+      z-index: 100;
+      overflow: hidden;
+    }
+
+    #assist-menu.hidden {
+      display: none;
+    }
+
+    #assist-menu li {
+      padding: 9px 16px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    #assist-menu li:hover {
+      background: #f0f0f0;
+    }
+
+    #assist-menu li.divider {
+      padding: 0;
+      height: 1px;
+      background: #eee;
+      cursor: default;
+    }
+
+    #active-clue-bar {
+      width: 100%;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      line-height: 1.4;
+      min-height: 44px;
+    }
+
+    #active-clue-bar .clue-num {
+      font-weight: 700;
+      margin-right: 4px;
+    }
+
+    main {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 24px;
+      width: 100%;
+      max-width: 900px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    main.large-grid {
+      max-width: 1100px;
+      justify-content: flex-start;
+    }
+
+    #active-clue-bar {
+      flex-basis: 100%;
+    }
+
+    #left {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    #right {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    #board {
+      display: grid;
+      border: 2px solid #1a1a1a;
+      width: fit-content;
+    }
+
+    .cell {
+      width: var(--cell-size, 40px);
+      height: var(--cell-size, 40px);
+    }
+
+    .cell {
+      position: relative;
+      border: 1px solid #ccc;
+      background: #fff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cell.block {
+      background: #1a1a1a;
+      cursor: default;
+    }
+
+    .cell.active {
+      background: #ffd700;
+    }
+
+    .cell.highlight {
+      background: #a7d8ff;
+    }
+
+    .cell.active.highlight {
+      background: #ffd700;
+    }
+
+    .cell.circle::after {
+      content: "";
+      position: absolute;
+      top: 3%;
+      left: 3%;
+      width: 94%;
+      height: 94%;
+      border: 1px solid #666;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .cell.shaded {
+      background: #dcdcdc;
+    }
+
+    .cell.shaded.active {
+      background: #ffd700;
+    }
+
+    .cell.shaded.highlight {
+      background: #a7d8ff;
+    }
+
+    .cell.shaded.active.highlight {
+      background: #ffd700;
+    }
+
+    .cell-label {
+      position: absolute;
+      top: 2px;
+      left: 3px;
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .cell-letter {
+      font-size: 20px;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1;
+      padding-top: 10%;
+      user-select: none;
+    }
+
+    .cell.incorrect .cell-letter {
+      color: red;
+    }
+
+    .cell.revealed .cell-letter {
+      color: #1a6fdb;
+    }
+
+    #clues {
+      display: flex;
+      gap: 24px;
+      width: 100%;
+    }
+
+    .clue-list {
+      flex: 1;
+    }
+
+    .clue-list h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+
+    .clue-list ol {
+      list-style: none;
+    }
+
+    .clue-list li {
+      font-size: 0.82rem;
+      padding: 5px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+      line-height: 1.4;
+    }
+
+    .clue-list li:hover {
+      background: #eee;
+    }
+
+    .clue-list li.active {
+      background: #a7d8ff;
+    }
+
+    .clue-list li.filled {
+      color: #999;
+      text-decoration: line-through;
+    }
+
+    .clue-list li .num {
+      font-weight: 700;
+      margin-right: 4px;
+    }
+
+    #congrats,
+    #try-again {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #congrats.hidden,
+    #try-again.hidden {
+      display: none;
+    }
+
+    #congrats-box,
+    #try-again-box {
+      background: #fff;
+      padding: 32px 40px;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 1.4rem;
+    }
+
+    #congrats-box button,
+    #try-again-box button {
+      margin-top: 16px;
+      padding: 8px 20px;
+      border: none;
+      background: #1a1a1a;
+      color: #fff;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 12px;
+      }
+
+      header h1 {
+        font-size: 1.3rem;
+      }
+
+      main {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+      }
+
+      #left {
+        flex: none;
+        width: auto;
+        max-width: 100%;
+        overflow-x: auto;
+      }
+
+      .cell {
+        width: 36px;
+        height: 36px;
+      }
+
+      #right {
+        width: 100%;
+        max-width: 500px;
+      }
+
+      #clues {
+        gap: 12px;
+      }
+
+      .clue-list li {
+        font-size: 0.88rem;
+        padding: 7px 6px;
+      }
+
+      .cell-label {
+        font-size: 9px;
+      }
+
+      .cell-letter {
+        font-size: 18px;
+      }
+
+      #congrats-box,
+      #try-again-box {
+        padding: 24px 28px;
+        font-size: 1.2rem;
+        margin: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1 id="date"></h1>
+    <div id="puzzle-picker">
+      <button data-puzzle="mini" class="active">Mini</button>
+      <button data-puzzle="midi">Midi</button>
+      <button data-puzzle="daily">Daily</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="active-clue-bar"><span class="clue-num"></span><span class="clue-text"></span></div>
+    <div id="left">
+      <div id="board"></div>
+      <div id="assist-wrapper">
+        <button id="assist-btn">Assist ▾</button>
+        <ul id="assist-menu" class="hidden">
+          <li data-action="reveal-letter">Reveal Letter</li>
+          <li data-action="reveal-word">Reveal Word</li>
+          <li class="divider"></li>
+          <li data-action="check-letter">Check Letter</li>
+          <li data-action="check-word">Check Word</li>
+          <li data-action="check-grid">Check Grid</li>
+        </ul>
+      </div>
+    </div>
+    <div id="right">
+      <div id="clues">
+        <div class="clue-list">
+          <h2>Across</h2>
+          <ol id="clues-across"></ol>
+        </div>
+        <div class="clue-list">
+          <h2>Down</h2>
+          <ol id="clues-down"></ol>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="try-again" class="hidden">
+    <div id="try-again-box">
+      <p>Not quite — try again!</p>
+      <button onclick="document.getElementById('try-again').classList.add('hidden')">Keep trying</button>
+    </div>
+  </div>
+
+  <div id="congrats" class="hidden">
+    <div id="congrats-box">
+      <p>🎉 Puzzle complete!</p>
+      <button onclick="document.getElementById('congrats').classList.add('hidden')">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const PUZZLES = { mini: "output/mini.json", midi: "output/midi.json", daily: "output/daily.json" };
+    let currentPuzzle = "mini";
+    let puzzle = null;
+    let state = { focus: null, direction: "across" };
+
+    const hiddenInput = document.createElement("input");
+    hiddenInput.setAttribute("autocomplete", "off");
+    hiddenInput.setAttribute("autocorrect", "off");
+    hiddenInput.setAttribute("autocapitalize", "characters");
+    hiddenInput.setAttribute("spellcheck", "false");
+    hiddenInput.style.cssText = "position:fixed;opacity:0;width:1px;height:1px;bottom:0;left:0;border:none;padding:0;";
+    document.body.appendChild(hiddenInput);
+
+    hiddenInput.addEventListener("input", () => {
+      if (!state.focus) return;
+      const { row, col } = state.focus;
+      if (getCellEl(row, col)?.dataset.locked === "true") { hiddenInput.value = ""; return; }
+      const val = hiddenInput.value.replace(/[^a-zA-Z]/g, "").slice(-1).toUpperCase();
+      hiddenInput.value = "";
+      if (!val) return;
+      getCellEl(row, col)?.classList.remove("incorrect");
+      setCellValue(row, col, val);
+      advance(row, col);
+      const idx = row * puzzle.size.cols + col;
+      ["across", "down"].forEach(dir => {
+        const clue = puzzle.clues[dir]?.find(c => c.cells.includes(idx));
+        if (clue) markClueCompleted(clue, dir);
+      });
+      checkComplete();
+    });
+
+    hiddenInput.addEventListener("keydown", (e) => {
+      if (!state.focus) return;
+      const { row, col } = state.focus;
+      if (e.key === "Backspace") {
+        e.preventDefault();
+        const isLocked = getCellEl(row, col)?.dataset.locked === "true";
+        if (!isLocked && getCellValue(row, col) !== "") {
+          setCellValue(row, col, "");
+          const idx = row * puzzle.size.cols + col;
+          ["across", "down"].forEach(dir => {
+            const clue = puzzle.clues[dir]?.find(c => c.cells.includes(idx));
+            if (clue) markClueCompleted(clue, dir);
+          });
+          checkComplete();
+        } else { retreat(row, col); }
+        return;
+      }
+      if (e.key === "Enter") { e.preventDefault(); cycleClue(1, true); return; }
+      if (e.key === "Tab") { e.preventDefault(); cycleClue(e.shiftKey ? -1 : 1); return; }
+      const arrows = { ArrowRight: [0, 1, "across"], ArrowLeft: [0, -1, "across"], ArrowDown: [1, 0, "down"], ArrowUp: [-1, 0, "down"] };
+      if (arrows[e.key]) {
+        const [dr, dc, dir] = arrows[e.key];
+        e.preventDefault();
+        state.direction = dir;
+        moveToNext(row, col, dr, dc);
+      }
+    });
+
+    async function init() {
+      const res = await fetch(PUZZLES[currentPuzzle]);
+      puzzle = await res.json();
+      document.getElementById("date").textContent = new Date().toLocaleDateString("en-US", {
+        weekday: "long", year: "numeric", month: "long", day: "numeric"
+      });
+      buildBoard();
+      buildClues();
+      const firstCell = puzzle.grid.flat().find(cell => !cell.is_block);
+      state.focus = firstCell ? { row: firstCell.row, col: firstCell.col } : { row: 0, col: 0 };
+      state.direction = "across";
+      updateHighlights();
+      hiddenInput.focus({ preventScroll: true });
+    }
+
+    function buildBoard() {
+      const board = document.getElementById("board");
+      const { rows, cols } = puzzle.size;
+      const maxDim = Math.max(rows, cols);
+      const cellSize = maxDim <= 5 ? 64 : maxDim <= 9 ? 52 : 40;
+      document.querySelector("main").classList.toggle("large-grid", maxDim > 9);
+      board.style.setProperty("--cell-size", cellSize + "px");
+      board.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+      board.style.gridTemplateRows = `repeat(${rows}, 1fr)`;
+      puzzle.grid.forEach(row => row.forEach(cell => {
+        const el = document.createElement("div");
+        el.className = "cell" + (cell.is_block ? " block" : "");
+        if (cell.type === 3) el.classList.add("circle");
+        if (cell.type === 2) el.classList.add("shaded");
+        el.dataset.row = cell.row;
+        el.dataset.col = cell.col;
+        if (!cell.is_block) {
+          if (cell.label) {
+            const lbl = document.createElement("span");
+            lbl.className = "cell-label";
+            lbl.textContent = cell.label;
+            el.appendChild(lbl);
+          }
+          const letter = document.createElement("span");
+          letter.className = "cell-letter";
+          el.appendChild(letter);
+          el.addEventListener("pointerdown", (e) => {
+            el._tapStart = { x: e.clientX, y: e.clientY };
+            if (document.activeElement === hiddenInput) e.preventDefault();
+          });
+          el.addEventListener("pointerup", (e) => {
+            const s = el._tapStart;
+            if (!s) return;
+            const dx = e.clientX - s.x, dy = e.clientY - s.y;
+            if (Math.sqrt(dx * dx + dy * dy) < 8) handleCellClick(cell.row, cell.col);
+          });
+        }
+        board.appendChild(el);
+      }));
+    }
+
+    function getCellValue(row, col) { return getCellEl(row, col)?.querySelector(".cell-letter")?.textContent ?? ""; }
+    function setCellValue(row, col, val) { const s = getCellEl(row, col)?.querySelector(".cell-letter"); if (s) s.textContent = val; }
+    function getCell(row, col) { return puzzle.grid[row]?.[col] ?? null; }
+    function getCellEl(row, col) { return document.querySelector(`.cell[data-row="${row}"][data-col="${col}"]`); }
+
+    function focusCell(row, col, dir, fromTap = false) {
+      if (!getCell(row, col) || getCell(row, col).is_block) return;
+      state.focus = { row, col };
+      state.direction = dir ?? state.direction;
+      updateHighlights();
+      if (fromTap || document.activeElement === hiddenInput) hiddenInput.focus({ preventScroll: true });
+    }
+
+    function updateHighlights() {
+      document.querySelectorAll(".cell").forEach(el => el.classList.remove("active", "highlight"));
+      const { row, col } = state.focus;
+      const clue = getActiveClue();
+      if (clue) {
+        const { cols } = puzzle.size;
+        clue.cells.forEach(idx => getCellEl(Math.floor(idx / cols), idx % cols)?.classList.add("highlight"));
+      }
+      getCellEl(row, col)?.classList.add("active");
+      document.querySelectorAll(".clue-list li").forEach(li => li.classList.remove("active"));
+      if (clue) {
+        const li = document.querySelector(`li[data-dir="${state.direction}"][data-num="${clue.number}"]`);
+        if (li) { li.classList.add("active"); }
+      }
+      const bar = document.getElementById("active-clue-bar");
+      if (bar && clue) {
+        bar.querySelector(".clue-num").textContent = `${clue.number} ${state.direction === "across" ? "A" : "D"}.`;
+        bar.querySelector(".clue-text").textContent = clue.clue;
+      }
+    }
+
+    function getActiveClue() {
+      if (!state.focus) return null;
+      const { row, col } = state.focus;
+      const idx = row * puzzle.size.cols + col;
+      return puzzle.clues[state.direction]?.find(c => c.cells.includes(idx)) ?? null;
+    }
+
+    function handleCellClick(row, col) {
+      if (state.focus?.row === row && state.focus?.col === col)
+        state.direction = state.direction === "across" ? "down" : "across";
+      focusCell(row, col, undefined, true);
+    }
+
+    function advance(row, col) {
+      const clue = getActiveClue();
+      if (!clue) { moveToNext(row, col, ...(state.direction === "across" ? [0, 1] : [1, 0])); return; }
+      const { cols } = puzzle.size;
+      const currentPos = clue.cells.indexOf(row * cols + col);
+      for (let i = currentPos + 1; i < clue.cells.length; i++) {
+        const r = Math.floor(clue.cells[i] / cols), c = clue.cells[i] % cols;
+        if (getCellValue(r, c) === "") { focusCell(r, c); return; }
+      }
+      cycleClue(1, true);
+    }
+
+    function retreat(row, col) {
+      const [dr, dc] = state.direction === "across" ? [0, -1] : [-1, 0];
+      const { rows, cols } = puzzle.size;
+      let r = row + dr, c = col + dc;
+      while (r >= 0 && r < rows && c >= 0 && c < cols) {
+        const cell = getCell(r, c);
+        if (cell && !cell.is_block) { focusCell(r, c); return; }
+        r += dr; c += dc;
+      }
+      const list = [...puzzle.clues.across, ...puzzle.clues.down];
+      const current = getActiveClue();
+      const idx = list.findIndex(c => c === current);
+      if (idx === 0) return;
+      const prev = list[idx - 1];
+      if (!prev) return;
+      const lastCell = prev.cells[prev.cells.length - 1];
+      state.direction = puzzle.clues.across.includes(prev) ? "across" : "down";
+      focusCell(Math.floor(lastCell / cols), lastCell % cols);
+    }
+
+    function moveToNext(row, col, dr, dc) {
+      let r = row + dr, c = col + dc;
+      const { rows, cols } = puzzle.size;
+      while (r >= 0 && r < rows && c >= 0 && c < cols) {
+        const cell = getCell(r, c);
+        if (cell && !cell.is_block) { focusCell(r, c); return; }
+        r += dr; c += dc;
+      }
+    }
+
+    function cycleClue(dir, skipFilled = false) {
+      const list = [...puzzle.clues.across, ...puzzle.clues.down];
+      const current = getActiveClue();
+      let idx = list.findIndex(c => c === current);
+      for (let i = 1; i <= list.length; i++) {
+        const next = list[(idx + dir * i + list.length) % list.length];
+        const nextDir = puzzle.clues.across.includes(next) ? "across" : "down";
+        if (skipFilled && isClueFilled(next)) continue;
+        const { cols } = puzzle.size;
+        const targetCell = next.cells.find(ci => getCellValue(Math.floor(ci / cols), ci % cols) === "") ?? next.cells[0];
+        state.direction = nextDir;
+        focusCell(Math.floor(targetCell / puzzle.size.cols), targetCell % puzzle.size.cols);
+        return;
+      }
+    }
+
+    function buildClues() {
+      ["across", "down"].forEach(dir => {
+        const ol = document.getElementById(`clues-${dir}`);
+        puzzle.clues[dir].forEach(clue => {
+          const li = document.createElement("li");
+          li.dataset.dir = dir;
+          li.dataset.num = clue.number;
+          li.innerHTML = `<span class="num">${clue.number}</span>${clue.clue}`;
+          li.addEventListener("click", () => {
+            const firstCell = clue.cells[0];
+            state.direction = dir;
+            focusCell(Math.floor(firstCell / puzzle.size.cols), firstCell % puzzle.size.cols, dir, true);
+          });
+          ol.appendChild(li);
+        });
+      });
+    }
+
+    function isClueFilled(clue) {
+      const { cols } = puzzle.size;
+      return clue.cells.every(idx => getCellValue(Math.floor(idx / cols), idx % cols) !== "");
+    }
+
+    function markClueCompleted(clue, dir) {
+      const li = document.querySelector(`li[data-dir="${dir}"][data-num="${clue.number}"]`);
+      if (li) li.classList.toggle("filled", isClueFilled(clue));
+    }
+
+    function checkComplete() {
+      const cells = puzzle.grid.flat().filter(cell => !cell.is_block);
+      const allFilled = cells.every(cell => getCellValue(cell.row, cell.col) !== "");
+      const allCorrect = cells.every(cell => getCellValue(cell.row, cell.col).toUpperCase() === cell.answer);
+      if (allCorrect) {
+        state.focus = null;
+        document.querySelectorAll(".cell").forEach(el => el.classList.remove("active", "highlight"));
+        hiddenInput.blur();
+        document.getElementById("congrats").classList.remove("hidden");
+      } else if (allFilled) {
+        document.getElementById("try-again").classList.remove("hidden");
+      }
+    }
+
+    function revealCell(row, col) {
+      const cell = getCell(row, col);
+      if (!cell || cell.is_block) return;
+      setCellValue(row, col, cell.answer);
+      const el = getCellEl(row, col);
+      el.classList.remove("incorrect");
+      el.classList.add("revealed");
+      lockCell(row, col);
+      const idx = row * puzzle.size.cols + col;
+      ["across", "down"].forEach(dir => {
+        const clue = puzzle.clues[dir]?.find(c => c.cells.includes(idx));
+        if (clue) markClueCompleted(clue, dir);
+      });
+      checkComplete();
+    }
+
+    function checkCell(row, col) {
+      const cell = getCell(row, col);
+      if (!cell || cell.is_block) return;
+      const val = getCellValue(row, col);
+      if (!val) return;
+      const el = getCellEl(row, col);
+      el.classList.remove("incorrect", "revealed");
+      if (val.toUpperCase() !== cell.answer) el.classList.add("incorrect");
+      else lockCell(row, col);
+    }
+
+    function lockCell(row, col) {
+      const el = getCellEl(row, col);
+      if (el) el.dataset.locked = "true";
+    }
+
+    function handleAssist(action) {
+      if (!state.focus) return;
+      const { row, col } = state.focus;
+      const clue = getActiveClue();
+      if (action === "reveal-letter") revealCell(row, col);
+      else if (action === "reveal-word" && clue)
+        clue.cells.forEach(idx => revealCell(Math.floor(idx / puzzle.size.cols), idx % puzzle.size.cols));
+      else if (action === "check-letter") checkCell(row, col);
+      else if (action === "check-word" && clue)
+        clue.cells.forEach(idx => checkCell(Math.floor(idx / puzzle.size.cols), idx % puzzle.size.cols));
+      else if (action === "check-grid")
+        puzzle.grid.flat().forEach(cell => { if (!cell.is_block) checkCell(cell.row, cell.col); });
+    }
+
+    document.getElementById("assist-btn").addEventListener("click", (e) => {
+      e.stopPropagation();
+      document.getElementById("assist-menu").classList.toggle("hidden");
+    });
+    document.getElementById("assist-menu").addEventListener("click", (e) => {
+      const action = e.target.dataset.action;
+      if (!action) return;
+      handleAssist(action);
+      document.getElementById("assist-menu").classList.add("hidden");
+    });
+    document.addEventListener("click", () => document.getElementById("assist-menu").classList.add("hidden"));
+
+    document.getElementById("puzzle-picker").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-puzzle]");
+      if (!btn || btn.dataset.puzzle === currentPuzzle) return;
+      currentPuzzle = btn.dataset.puzzle;
+      document.querySelectorAll("#puzzle-picker button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("board").innerHTML = "";
+      document.getElementById("clues-across").innerHTML = "";
+      document.getElementById("clues-down").innerHTML = "";
+      document.getElementById("congrats").classList.add("hidden");
+      document.getElementById("try-again").classList.add("hidden");
+      init();
+    });
+
+    init();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,1111 @@
+{
+  "size": {
+    "rows": 9,
+    "cols": 9
+  },
+  "grid": [
+    [
+      {
+        "index": 0,
+        "row": 0,
+        "col": 0,
+        "answer": "A",
+        "label": "1",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 1,
+        "row": 0,
+        "col": 1,
+        "answer": "M",
+        "label": "2",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 2,
+        "row": 0,
+        "col": 2,
+        "answer": "C",
+        "label": "3",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 3,
+        "row": 0,
+        "col": 3,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 4,
+        "row": 0,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 5,
+        "row": 0,
+        "col": 5,
+        "answer": "L",
+        "label": "4",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 6,
+        "row": 0,
+        "col": 6,
+        "answer": "E",
+        "label": "5",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 7,
+        "row": 0,
+        "col": 7,
+        "answer": "W",
+        "label": "6",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 8,
+        "row": 0,
+        "col": 8,
+        "answer": "D",
+        "label": "7",
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 9,
+        "row": 1,
+        "col": 0,
+        "answer": "L",
+        "label": "8",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 10,
+        "row": 1,
+        "col": 1,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 11,
+        "row": 1,
+        "col": 2,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 12,
+        "row": 1,
+        "col": 3,
+        "answer": "N",
+        "label": "9",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 13,
+        "row": 1,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 14,
+        "row": 1,
+        "col": 5,
+        "answer": "A",
+        "label": "10",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 15,
+        "row": 1,
+        "col": 6,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 16,
+        "row": 1,
+        "col": 7,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 17,
+        "row": 1,
+        "col": 8,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 18,
+        "row": 2,
+        "col": 0,
+        "answer": "I",
+        "label": "11",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 19,
+        "row": 2,
+        "col": 1,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 20,
+        "row": 2,
+        "col": 2,
+        "answer": "W",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 21,
+        "row": 2,
+        "col": 3,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 22,
+        "row": 2,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 23,
+        "row": 2,
+        "col": 5,
+        "answer": "C",
+        "label": "12",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 24,
+        "row": 2,
+        "col": 6,
+        "answer": "L",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 25,
+        "row": 2,
+        "col": 7,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 26,
+        "row": 2,
+        "col": 8,
+        "answer": "G",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 27,
+        "row": 3,
+        "col": 0,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 28,
+        "row": 3,
+        "col": 1,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 29,
+        "row": 3,
+        "col": 2,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 30,
+        "row": 3,
+        "col": 3,
+        "answer": "S",
+        "label": "13",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 31,
+        "row": 3,
+        "col": 4,
+        "answer": "H",
+        "label": "14",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 32,
+        "row": 3,
+        "col": 5,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 33,
+        "row": 3,
+        "col": 6,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 34,
+        "row": 3,
+        "col": 7,
+        "answer": "F",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 35,
+        "row": 3,
+        "col": 8,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      }
+    ],
+    [
+      {
+        "index": 36,
+        "row": 4,
+        "col": 0,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 37,
+        "row": 4,
+        "col": 1,
+        "answer": "G",
+        "label": "15",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 38,
+        "row": 4,
+        "col": 2,
+        "answer": "R",
+        "label": "16",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 39,
+        "row": 4,
+        "col": 3,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 40,
+        "row": 4,
+        "col": 4,
+        "answer": "Y",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 41,
+        "row": 4,
+        "col": 5,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 42,
+        "row": 4,
+        "col": 6,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 43,
+        "row": 4,
+        "col": 7,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 44,
+        "row": 4,
+        "col": 8,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      }
+    ],
+    [
+      {
+        "index": 45,
+        "row": 5,
+        "col": 0,
+        "answer": "H",
+        "label": "17",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 46,
+        "row": 5,
+        "col": 1,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 47,
+        "row": 5,
+        "col": 2,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 48,
+        "row": 5,
+        "col": 3,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 49,
+        "row": 5,
+        "col": 4,
+        "answer": "D",
+        "label": "18",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 50,
+        "row": 5,
+        "col": 5,
+        "answer": "R",
+        "label": "19",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 51,
+        "row": 5,
+        "col": 6,
+        "answer": "O",
+        "label": "20",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 52,
+        "row": 5,
+        "col": 7,
+        "answer": "O",
+        "label": "21",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 53,
+        "row": 5,
+        "col": 8,
+        "answer": "P",
+        "label": "22",
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 54,
+        "row": 6,
+        "col": 0,
+        "answer": "O",
+        "label": "23",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 55,
+        "row": 6,
+        "col": 1,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 56,
+        "row": 6,
+        "col": 2,
+        "answer": "P",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 57,
+        "row": 6,
+        "col": 3,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 58,
+        "row": 6,
+        "col": 4,
+        "answer": "R",
+        "label": "24",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 59,
+        "row": 6,
+        "col": 5,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 60,
+        "row": 6,
+        "col": 6,
+        "answer": "D",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 61,
+        "row": 6,
+        "col": 7,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 62,
+        "row": 6,
+        "col": 8,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 63,
+        "row": 7,
+        "col": 0,
+        "answer": "N",
+        "label": "25",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 64,
+        "row": 7,
+        "col": 1,
+        "answer": "S",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 65,
+        "row": 7,
+        "col": 2,
+        "answer": "A",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 66,
+        "row": 7,
+        "col": 3,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 67,
+        "row": 7,
+        "col": 4,
+        "answer": "A",
+        "label": "26",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 68,
+        "row": 7,
+        "col": 5,
+        "answer": "G",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 69,
+        "row": 7,
+        "col": 6,
+        "answer": "I",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 70,
+        "row": 7,
+        "col": 7,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 71,
+        "row": 7,
+        "col": 8,
+        "answer": "G",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      }
+    ],
+    [
+      {
+        "index": 72,
+        "row": 8,
+        "col": 0,
+        "answer": "K",
+        "label": "27",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 73,
+        "row": 8,
+        "col": 1,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 74,
+        "row": 8,
+        "col": 2,
+        "answer": "Y",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 75,
+        "row": 8,
+        "col": 3,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 76,
+        "row": 8,
+        "col": 4,
+        "answer": "S",
+        "label": "28",
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 77,
+        "row": 8,
+        "col": 5,
+        "answer": "U",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 78,
+        "row": 8,
+        "col": 6,
+        "answer": "N",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 79,
+        "row": 8,
+        "col": 7,
+        "answer": "K",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 80,
+        "row": 8,
+        "col": 8,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      }
+    ]
+  ],
+  "clues": {
+    "across": [
+      {
+        "number": 1,
+        "clue": "Original airer of \"Mad Men\"",
+        "answer": "AMC",
+        "cells": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "number": 4,
+        "clue": "Word that rhymes with \"crude,\" aptly",
+        "answer": "LEWD",
+        "cells": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "number": 8,
+        "clue": "Eccentric sort",
+        "answer": "LOON",
+        "cells": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "number": 10,
+        "clue": "___ tikki (potato-laden Indian snack)",
+        "answer": "ALOO",
+        "cells": [
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "number": 11,
+        "clue": "State bounded by the Missouri and Mississippi rivers",
+        "answer": "IOWA",
+        "cells": [
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "number": 12,
+        "clue": "Drain pain",
+        "answer": "CLOG",
+        "cells": [
+          23,
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "number": 13,
+        "clue": "Bundle of papers",
+        "answer": "SHEAF",
+        "cells": [
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "number": 15,
+        "clue": "Like the sky on an overcast day",
+        "answer": "GRAY",
+        "cells": [
+          37,
+          38,
+          39,
+          40
+        ]
+      },
+      {
+        "number": 17,
+        "clue": "Garden tool for weeding",
+        "answer": "HOE",
+        "cells": [
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "number": 18,
+        "clue": "Wilt",
+        "answer": "DROOP",
+        "cells": [
+          49,
+          50,
+          51,
+          52,
+          53
+        ]
+      },
+      {
+        "number": 23,
+        "clue": "Alley-___",
+        "answer": "OOP",
+        "cells": [
+          54,
+          55,
+          56
+        ]
+      },
+      {
+        "number": 24,
+        "clue": "Lines that join the center of a circle to its circumference",
+        "answer": "RADII",
+        "cells": [
+          58,
+          59,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "number": 25,
+        "clue": "Government org. with codebreakers",
+        "answer": "NSA",
+        "cells": [
+          63,
+          64,
+          65
+        ]
+      },
+      {
+        "number": 26,
+        "clue": "It is \"not 'lost youth' but a new stage of opportunity and strength,\" per Betty Friedan",
+        "answer": "AGING",
+        "cells": [
+          67,
+          68,
+          69,
+          70,
+          71
+        ]
+      },
+      {
+        "number": 27,
+        "clue": "Door opener",
+        "answer": "KEY",
+        "cells": [
+          72,
+          73,
+          74
+        ]
+      },
+      {
+        "number": 28,
+        "clue": "Like some detected battleships, in the game Battleship",
+        "answer": "SUNK",
+        "cells": [
+          76,
+          77,
+          78,
+          79
+        ]
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "Comedian Wong",
+        "answer": "ALI",
+        "cells": [
+          0,
+          9,
+          18
+        ]
+      },
+      {
+        "number": 2,
+        "clue": "Sound from a 3-Down",
+        "answer": "MOO",
+        "cells": [
+          1,
+          10,
+          19
+        ]
+      },
+      {
+        "number": 3,
+        "clue": "Animal with a four-chambered stomach",
+        "answer": "COW",
+        "cells": [
+          2,
+          11,
+          20
+        ]
+      },
+      {
+        "number": 4,
+        "clue": "Shoestring",
+        "answer": "LACE",
+        "cells": [
+          5,
+          14,
+          23,
+          32
+        ]
+      },
+      {
+        "number": 5,
+        "clue": "Jazz legend Fitzgerald",
+        "answer": "ELLA",
+        "cells": [
+          6,
+          15,
+          24,
+          33
+        ]
+      },
+      {
+        "number": 6,
+        "clue": "Sound from a 7-Down",
+        "answer": "WOOF",
+        "cells": [
+          7,
+          16,
+          25,
+          34
+        ]
+      },
+      {
+        "number": 7,
+        "clue": "Animal with a unique nose print, similar to human fingerprints",
+        "answer": "DOG",
+        "cells": [
+          8,
+          17,
+          26
+        ]
+      },
+      {
+        "number": 9,
+        "clue": "Org. featured in \"Gravity\" ",
+        "answer": "NASA",
+        "cells": [
+          12,
+          21,
+          30,
+          39
+        ]
+      },
+      {
+        "number": 14,
+        "clue": "Jellyfish-like creatures named for a figure in Greek mythology",
+        "answer": "HYDRAS",
+        "cells": [
+          31,
+          40,
+          49,
+          58,
+          67,
+          76
+        ]
+      },
+      {
+        "number": 15,
+        "clue": "Animal that can migrate up to 1,500 miles in a day",
+        "answer": "GOOSE",
+        "cells": [
+          37,
+          46,
+          55,
+          64,
+          73
+        ]
+      },
+      {
+        "number": 16,
+        "clue": "Square up, as a debt",
+        "answer": "REPAY",
+        "cells": [
+          38,
+          47,
+          56,
+          65,
+          74
+        ]
+      },
+      {
+        "number": 17,
+        "clue": "Sound from a 15-Down",
+        "answer": "HONK",
+        "cells": [
+          45,
+          54,
+          63,
+          72
+        ]
+      },
+      {
+        "number": 19,
+        "clue": "Brand of tomato sauce",
+        "answer": "RAGU",
+        "cells": [
+          50,
+          59,
+          68,
+          77
+        ]
+      },
+      {
+        "number": 20,
+        "clue": "Norse god of war",
+        "answer": "ODIN",
+        "cells": [
+          51,
+          60,
+          69,
+          78
+        ]
+      },
+      {
+        "number": 21,
+        "clue": "Sound from a 22-Down",
+        "answer": "OINK",
+        "cells": [
+          52,
+          61,
+          70,
+          79
+        ]
+      },
+      {
+        "number": 22,
+        "clue": "Animal who relies on mud to stay cool",
+        "answer": "PIG",
+        "cells": [
+          53,
+          62,
+          71
+        ]
+      }
+    ]
+  }
+}
