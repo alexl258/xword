@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-from playwright.sync_api import sync_playwright
+from playwright.async_api import async_playwright
+from html.parser import HTMLParser
+import asyncio
 import os
 import json
+import time
 
 PUZZLES = {
     "mini":  "https://www.nytimes.com/crosswords/game/mini",
@@ -9,6 +12,31 @@ PUZZLES = {
     "daily": "https://www.nytimes.com/crosswords/game/daily",
 }
 OUTPUT_DIR = "output"
+SCRAPE_TIMEOUT_SECONDS = 30
+
+
+class TextExtractor(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+    def text(self):
+        return "".join(self.parts)
+
+
+def extract_text(parts: list[dict]) -> str:
+    text = []
+    for part in parts:
+        if "plain" in part:
+            text.append(part["plain"])
+        elif "formatted" in part:
+            parser = TextExtractor()
+            parser.feed(part["formatted"])
+            text.append(parser.text())
+    return "".join(text)
 
 
 def parse(api_data: dict) -> dict:
@@ -39,7 +67,7 @@ def parse(api_data: dict) -> dict:
         answer = "".join(raw_cells[i].get("answer", "") for i in clue["cells"])
         clues[direction].append({
             "number": int(clue["label"]),
-            "clue": clue["text"][0]["plain"],
+            "clue": extract_text(clue["text"]),
             "answer": answer,
             "cells": clue["cells"],
         })
@@ -51,52 +79,63 @@ def parse(api_data: dict) -> dict:
     }
 
 
-def scrape_one(page, name: str, url: str) -> dict | None:
-    api_data = None
+async def scrape_one(page, name: str, url: str) -> dict | None:
+    api_data = asyncio.get_running_loop().create_future()
 
-    def handle_response(response):
-        nonlocal api_data
-        if api_data:
+    async def handle_response(response):
+        if api_data.done():
             return
         if "svc/crosswords/v" in response.url and response.url.endswith(".json"):
             try:
-                data = response.json()
-                if "body" in data:
-                    api_data = data
+                data = await response.json()
+                if "body" in data and not api_data.done():
+                    api_data.set_result(data)
                     print(f"[{name}] Intercepted: {response.url}")
             except Exception:
                 pass
 
     page.on("response", handle_response)
-    page.goto(url, wait_until="domcontentloaded")
-    page.wait_for_timeout(5000)
-    page.remove_listener("response", handle_response)
-
-    if not api_data:
-        print(f"[{name}] No API response intercepted — skipping")
+    try:
+        async with asyncio.timeout(SCRAPE_TIMEOUT_SECONDS):
+            await page.goto(url, wait_until="commit")
+            return parse(await api_data)
+    except Exception as exc:
+        print(f"[{name}] Unable to scrape — {type(exc).__name__}: {exc}")
         return None
+    finally:
+        page.remove_listener("response", handle_response)
+        if not api_data.done():
+            api_data.cancel()
 
-    return parse(api_data)
 
-
-def scrape_all():
+async def scrape_all():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
+    started = time.perf_counter()
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch()
-        page = browser.new_page()
+    async with async_playwright() as p:
+        browser = await p.chromium.launch()
+        context = await browser.new_context()
 
-        for name, url in PUZZLES.items():
+        async def scrape_and_save(name, url):
             print(f"\nScraping {name}...")
-            data = scrape_one(page, name, url)
+            page = await context.new_page()
+            try:
+                data = await scrape_one(page, name, url)
+            finally:
+                await page.close()
             if data:
                 path = os.path.join(OUTPUT_DIR, f"{name}.json")
                 with open(path, "w", encoding="utf-8") as f:
                     json.dump(data, f, indent=2)
                 print(f"[{name}] Saved to {path}")
 
-        browser.close()
+        try:
+            await asyncio.gather(*(scrape_and_save(name, url) for name, url in PUZZLES.items()))
+        finally:
+            await browser.close()
+
+    print(f"\nScraping finished in {time.perf_counter() - started:.1f}s")
 
 
 if __name__ == "__main__":
-    scrape_all()
+    asyncio.run(scrape_all())

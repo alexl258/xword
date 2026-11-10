@@ -497,14 +497,12 @@
         e.preventDefault();
         const isLocked = getCellEl(row, col)?.dataset.locked === "true";
         if (!isLocked && getCellValue(row, col) !== "") {
-          setCellValue(row, col, "");
-          const idx = row * puzzle.size.cols + col;
-          ["across", "down"].forEach(dir => {
-            const clue = puzzle.clues[dir]?.find(c => c.cells.includes(idx));
-            if (clue) markClueCompleted(clue, dir);
-          });
-          checkComplete();
-        } else { retreat(row, col); }
+          clearCell(row, col);
+        } else {
+          const previous = retreat(row, col);
+          if (previous && getCellEl(previous.row, previous.col)?.dataset.locked !== "true")
+            clearCell(previous.row, previous.col);
+        }
         return;
       }
       if (e.key === "Enter") { e.preventDefault(); cycleClue(1, true); return; }
@@ -576,6 +574,16 @@
 
     function getCellValue(row, col) { return getCellEl(row, col)?.querySelector(".cell-letter")?.textContent ?? ""; }
     function setCellValue(row, col, val) { const s = getCellEl(row, col)?.querySelector(".cell-letter"); if (s) s.textContent = val; }
+    function clearCell(row, col) {
+      if (getCellValue(row, col) === "") return;
+      setCellValue(row, col, "");
+      const idx = row * puzzle.size.cols + col;
+      ["across", "down"].forEach(dir => {
+        const clue = puzzle.clues[dir]?.find(c => c.cells.includes(idx));
+        if (clue) markClueCompleted(clue, dir);
+      });
+      checkComplete();
+    }
     function getCell(row, col) { return puzzle.grid[row]?.[col] ?? null; }
     function getCellEl(row, col) { return document.querySelector(`.cell[data-row="${row}"][data-col="${col}"]`); }
 
@@ -639,18 +647,20 @@
       let r = row + dr, c = col + dc;
       while (r >= 0 && r < rows && c >= 0 && c < cols) {
         const cell = getCell(r, c);
-        if (cell && !cell.is_block) { focusCell(r, c); return; }
+        if (cell && !cell.is_block) { focusCell(r, c); return { row: r, col: c }; }
         r += dr; c += dc;
       }
       const list = [...puzzle.clues.across, ...puzzle.clues.down];
       const current = getActiveClue();
       const idx = list.findIndex(c => c === current);
-      if (idx === 0) return;
+      if (idx === 0) return null;
       const prev = list[idx - 1];
-      if (!prev) return;
+      if (!prev) return null;
       const lastCell = prev.cells[prev.cells.length - 1];
       state.direction = puzzle.clues.across.includes(prev) ? "across" : "down";
-      focusCell(Math.floor(lastCell / cols), lastCell % cols);
+      const previousRow = Math.floor(lastCell / cols), previousCol = lastCell % cols;
+      focusCell(previousRow, previousCol);
+      return { row: previousRow, col: previousCol };
     }
 
     function moveToNext(row, col, dr, dc) {

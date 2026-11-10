@@ -9,7 +9,7 @@
         "index": 0,
         "row": 0,
         "col": 0,
-        "answer": "C",
+        "answer": "Y",
         "label": "1",
         "type": 1,
         "is_block": false
@@ -18,7 +18,7 @@
         "index": 1,
         "row": 0,
         "col": 1,
-        "answer": "O",
+        "answer": "A",
         "label": "2",
         "type": 1,
         "is_block": false
@@ -27,7 +27,7 @@
         "index": 2,
         "row": 0,
         "col": 2,
-        "answer": "A",
+        "answer": "P",
         "label": "3",
         "type": 1,
         "is_block": false
@@ -36,35 +36,35 @@
         "index": 3,
         "row": 0,
         "col": 3,
-        "answer": "S",
-        "label": "4",
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 4,
-        "row": 0,
-        "col": 4,
-        "answer": "T",
-        "label": "5",
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 5,
-        "row": 0,
-        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
+        "index": 4,
+        "row": 0,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 5,
+        "row": 0,
+        "col": 5,
+        "answer": "S",
+        "label": "4",
+        "type": 1,
+        "is_block": false
+      },
+      {
         "index": 6,
         "row": 0,
         "col": 6,
-        "answer": "A",
-        "label": "6",
+        "answer": "T",
+        "label": "5",
         "type": 1,
         "is_block": false
       },
@@ -72,8 +72,8 @@
         "index": 7,
         "row": 0,
         "col": 7,
-        "answer": "B",
-        "label": "7",
+        "answer": "O",
+        "label": "6",
         "type": 1,
         "is_block": false
       },
@@ -81,8 +81,8 @@
         "index": 8,
         "row": 0,
         "col": 8,
-        "answer": "B",
-        "label": "8",
+        "answer": "P",
+        "label": "7",
         "type": 1,
         "is_block": false
       },
@@ -90,26 +90,26 @@
         "index": 9,
         "row": 0,
         "col": 9,
-        "answer": "A",
-        "label": "9",
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 10,
-        "row": 0,
-        "col": 10,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
+        "index": 10,
+        "row": 0,
+        "col": 10,
+        "answer": "M",
+        "label": "8",
+        "type": 1,
+        "is_block": false
+      },
+      {
         "index": 11,
         "row": 0,
         "col": 11,
-        "answer": "G",
-        "label": "10",
+        "answer": "E",
+        "label": "9",
         "type": 1,
         "is_block": false
       },
@@ -117,8 +117,8 @@
         "index": 12,
         "row": 0,
         "col": 12,
-        "answer": "A",
-        "label": "11",
+        "answer": "L",
+        "label": "10",
         "type": 1,
         "is_block": false
       },
@@ -126,8 +126,8 @@
         "index": 13,
         "row": 0,
         "col": 13,
-        "answer": "P",
-        "label": "12",
+        "answer": "T",
+        "label": "11",
         "type": 1,
         "is_block": false
       },
@@ -136,7 +136,7 @@
         "row": 0,
         "col": 14,
         "answer": "S",
-        "label": "13",
+        "label": "12",
         "type": 1,
         "is_block": false
       }
@@ -146,8 +146,8 @@
         "index": 15,
         "row": 1,
         "col": 0,
-        "answer": "O",
-        "label": "14",
+        "answer": "E",
+        "label": "13",
         "type": 1,
         "is_block": false
       },
@@ -155,7 +155,7 @@
         "index": 16,
         "row": 1,
         "col": 1,
-        "answer": "A",
+        "answer": "M",
         "label": null,
         "type": 1,
         "is_block": false
@@ -164,7 +164,7 @@
         "index": 17,
         "row": 1,
         "col": 2,
-        "answer": "T",
+        "answer": "I",
         "label": null,
         "type": 1,
         "is_block": false
@@ -173,8 +173,8 @@
         "index": 18,
         "row": 1,
         "col": 3,
-        "answer": "E",
-        "label": null,
+        "answer": "T",
+        "label": "14",
         "type": 1,
         "is_block": false
       },
@@ -182,26 +182,26 @@
         "index": 19,
         "row": 1,
         "col": 4,
-        "answer": "S",
-        "label": null,
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 20,
-        "row": 1,
-        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
+        "index": 20,
+        "row": 1,
+        "col": 5,
+        "answer": "H",
+        "label": "15",
+        "type": 1,
+        "is_block": false
+      },
+      {
         "index": 21,
         "row": 1,
         "col": 6,
-        "answer": "F",
-        "label": "15",
+        "answer": "O",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -209,7 +209,7 @@
         "index": 22,
         "row": 1,
         "col": 7,
-        "answer": "O",
+        "answer": "M",
         "label": null,
         "type": 1,
         "is_block": false
@@ -218,7 +218,7 @@
         "index": 23,
         "row": 1,
         "col": 8,
-        "answer": "B",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -227,26 +227,26 @@
         "index": 24,
         "row": 1,
         "col": 9,
-        "answer": "S",
-        "label": null,
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 25,
-        "row": 1,
-        "col": 10,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
+        "index": 25,
+        "row": 1,
+        "col": 10,
+        "answer": "A",
+        "label": "16",
+        "type": 1,
+        "is_block": false
+      },
+      {
         "index": 26,
         "row": 1,
         "col": 11,
-        "answer": "A",
-        "label": "16",
+        "answer": "V",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -254,7 +254,7 @@
         "index": 27,
         "row": 1,
         "col": 12,
-        "answer": "M",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -263,7 +263,7 @@
         "index": 28,
         "row": 1,
         "col": 13,
-        "answer": "A",
+        "answer": "R",
         "label": null,
         "type": 1,
         "is_block": false
@@ -283,7 +283,7 @@
         "index": 30,
         "row": 2,
         "col": 0,
-        "answer": "C",
+        "answer": "T",
         "label": "17",
         "type": 1,
         "is_block": false
@@ -292,7 +292,7 @@
         "index": 31,
         "row": 2,
         "col": 1,
-        "answer": "H",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -301,7 +301,7 @@
         "index": 32,
         "row": 2,
         "col": 2,
-        "answer": "I",
+        "answer": "A",
         "label": null,
         "type": 1,
         "is_block": false
@@ -310,7 +310,7 @@
         "index": 33,
         "row": 2,
         "col": 3,
-        "answer": "C",
+        "answer": "R",
         "label": null,
         "type": 1,
         "is_block": false
@@ -319,8 +319,8 @@
         "index": 34,
         "row": 2,
         "col": 4,
-        "answer": "K",
-        "label": null,
+        "answer": "S",
+        "label": "18",
         "type": 1,
         "is_block": false
       },
@@ -328,8 +328,8 @@
         "index": 35,
         "row": 2,
         "col": 5,
-        "answer": "F",
-        "label": "18",
+        "answer": "H",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -337,7 +337,7 @@
         "index": 36,
         "row": 2,
         "col": 6,
-        "answer": "L",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -346,7 +346,7 @@
         "index": 37,
         "row": 2,
         "col": 7,
-        "answer": "I",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -355,7 +355,7 @@
         "index": 38,
         "row": 2,
         "col": 8,
-        "answer": "C",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -364,26 +364,26 @@
         "index": 39,
         "row": 2,
         "col": 9,
-        "answer": "K",
-        "label": null,
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 40,
-        "row": 2,
-        "col": 10,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
+        "index": 40,
+        "row": 2,
+        "col": 10,
+        "answer": "R",
+        "label": "19",
+        "type": 1,
+        "is_block": false
+      },
+      {
         "index": 41,
         "row": 2,
         "col": 11,
-        "answer": "L",
-        "label": "19",
+        "answer": "E",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -391,7 +391,7 @@
         "index": 42,
         "row": 2,
         "col": 12,
-        "answer": "E",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -400,7 +400,7 @@
         "index": 43,
         "row": 2,
         "col": 13,
-        "answer": "N",
+        "answer": "I",
         "label": null,
         "type": 1,
         "is_block": false
@@ -409,7 +409,7 @@
         "index": 44,
         "row": 2,
         "col": 14,
-        "answer": "A",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -420,7 +420,7 @@
         "index": 45,
         "row": 3,
         "col": 0,
-        "answer": "O",
+        "answer": "I",
         "label": "20",
         "type": 1,
         "is_block": false
@@ -429,7 +429,7 @@
         "index": 46,
         "row": 3,
         "col": 1,
-        "answer": "U",
+        "answer": "N",
         "label": null,
         "type": 1,
         "is_block": false
@@ -438,7 +438,7 @@
         "index": 47,
         "row": 3,
         "col": 2,
-        "answer": "T",
+        "answer": "N",
         "label": null,
         "type": 1,
         "is_block": false
@@ -447,44 +447,44 @@
         "index": 48,
         "row": 3,
         "col": 3,
-        "answer": null,
+        "answer": "I",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 49,
         "row": 3,
         "col": 4,
+        "answer": "E",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 50,
+        "row": 3,
+        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
-        "index": 50,
-        "row": 3,
-        "col": 5,
-        "answer": "L",
-        "label": "21",
-        "type": 1,
-        "is_block": false
-      },
-      {
         "index": 51,
         "row": 3,
         "col": 6,
-        "answer": "A",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 52,
         "row": 3,
         "col": 7,
-        "answer": "N",
-        "label": null,
+        "answer": "G",
+        "label": "21",
         "type": 1,
         "is_block": false
       },
@@ -492,26 +492,26 @@
         "index": 53,
         "row": 3,
         "col": 8,
-        "answer": null,
+        "answer": "I",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 54,
         "row": 3,
         "col": 9,
-        "answer": null,
-        "label": null,
+        "answer": "G",
+        "label": "22",
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 55,
         "row": 3,
         "col": 10,
         "answer": "I",
-        "label": "22",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -519,17 +519,17 @@
         "index": 56,
         "row": 3,
         "col": 11,
-        "answer": "O",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 57,
         "row": 3,
         "col": 12,
-        "answer": "N",
-        "label": null,
+        "answer": "I",
+        "label": "23",
         "type": 1,
         "is_block": false
       },
@@ -537,7 +537,7 @@
         "index": 58,
         "row": 3,
         "col": 13,
-        "answer": "I",
+        "answer": "K",
         "label": null,
         "type": 1,
         "is_block": false
@@ -546,7 +546,7 @@
         "index": 59,
         "row": 3,
         "col": 14,
-        "answer": "C",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -566,26 +566,26 @@
         "index": 61,
         "row": 4,
         "col": 1,
-        "answer": null,
-        "label": null,
+        "answer": "D",
+        "label": "24",
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 62,
         "row": 4,
         "col": 2,
-        "answer": null,
+        "answer": "O",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 63,
         "row": 4,
         "col": 3,
-        "answer": "B",
-        "label": "23",
+        "answer": "E",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -593,8 +593,8 @@
         "index": 64,
         "row": 4,
         "col": 4,
-        "answer": "R",
-        "label": "24",
+        "answer": "S",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -602,8 +602,8 @@
         "index": 65,
         "row": 4,
         "col": 5,
-        "answer": "I",
-        "label": null,
+        "answer": "T",
+        "label": "25",
         "type": 1,
         "is_block": false
       },
@@ -611,8 +611,8 @@
         "index": 66,
         "row": 4,
         "col": 6,
-        "answer": "C",
-        "label": null,
+        "answer": "H",
+        "label": "26",
         "type": 1,
         "is_block": false
       },
@@ -620,7 +620,7 @@
         "index": 67,
         "row": 4,
         "col": 7,
-        "answer": "K",
+        "answer": "A",
         "label": null,
         "type": 1,
         "is_block": false
@@ -629,8 +629,8 @@
         "index": 68,
         "row": 4,
         "col": 8,
-        "answer": "B",
-        "label": "25",
+        "answer": "T",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -638,8 +638,8 @@
         "index": 69,
         "row": 4,
         "col": 9,
-        "answer": "Y",
-        "label": "26",
+        "answer": "M",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -647,7 +647,7 @@
         "index": 70,
         "row": 4,
         "col": 10,
-        "answer": "B",
+        "answer": "A",
         "label": null,
         "type": 1,
         "is_block": false
@@ -656,8 +656,8 @@
         "index": 71,
         "row": 4,
         "col": 11,
-        "answer": "R",
-        "label": null,
+        "answer": "T",
+        "label": "27",
         "type": 1,
         "is_block": false
       },
@@ -665,7 +665,7 @@
         "index": 72,
         "row": 4,
         "col": 12,
-        "answer": "I",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -674,7 +674,7 @@
         "index": 73,
         "row": 4,
         "col": 13,
-        "answer": "C",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -683,7 +683,7 @@
         "index": 74,
         "row": 4,
         "col": 14,
-        "answer": "K",
+        "answer": "R",
         "label": null,
         "type": 1,
         "is_block": false
@@ -694,35 +694,35 @@
         "index": 75,
         "row": 5,
         "col": 0,
-        "answer": "I",
-        "label": "27",
+        "answer": null,
+        "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 76,
         "row": 5,
         "col": 1,
-        "answer": "T",
-        "label": "28",
+        "answer": null,
+        "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 77,
         "row": 5,
         "col": 2,
-        "answer": "S",
-        "label": "29",
+        "answer": null,
+        "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 78,
         "row": 5,
         "col": 3,
-        "answer": "L",
-        "label": null,
+        "answer": "S",
+        "label": "28",
         "type": 1,
         "is_block": false
       },
@@ -730,7 +730,7 @@
         "index": 79,
         "row": 5,
         "col": 4,
-        "answer": "I",
+        "answer": "H",
         "label": null,
         "type": 1,
         "is_block": false
@@ -739,7 +739,7 @@
         "index": 80,
         "row": 5,
         "col": 5,
-        "answer": "T",
+        "answer": "O",
         "label": null,
         "type": 1,
         "is_block": false
@@ -748,10 +748,10 @@
         "index": 81,
         "row": 5,
         "col": 6,
-        "answer": null,
+        "answer": "E",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 82,
@@ -766,17 +766,17 @@
         "index": 83,
         "row": 5,
         "col": 8,
-        "answer": "L",
-        "label": "30",
+        "answer": null,
+        "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 84,
         "row": 5,
         "col": 9,
-        "answer": "U",
-        "label": null,
+        "answer": "A",
+        "label": "29",
         "type": 1,
         "is_block": false
       },
@@ -784,7 +784,7 @@
         "index": 85,
         "row": 5,
         "col": 10,
-        "answer": "M",
+        "answer": "C",
         "label": null,
         "type": 1,
         "is_block": false
@@ -802,7 +802,7 @@
         "index": 87,
         "row": 5,
         "col": 12,
-        "answer": "T",
+        "answer": "R",
         "label": null,
         "type": 1,
         "is_block": false
@@ -831,8 +831,8 @@
         "index": 90,
         "row": 6,
         "col": 0,
-        "answer": "N",
-        "label": "31",
+        "answer": "A",
+        "label": "30",
         "type": 1,
         "is_block": false
       },
@@ -840,8 +840,8 @@
         "index": 91,
         "row": 6,
         "col": 1,
-        "answer": "I",
-        "label": null,
+        "answer": "D",
+        "label": "31",
         "type": 1,
         "is_block": false
       },
@@ -849,8 +849,8 @@
         "index": 92,
         "row": 6,
         "col": 2,
-        "answer": "K",
-        "label": null,
+        "answer": "A",
+        "label": "32",
         "type": 1,
         "is_block": false
       },
@@ -858,35 +858,35 @@
         "index": 93,
         "row": 6,
         "col": 3,
-        "answer": "O",
-        "label": null,
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 94,
-        "row": 6,
-        "col": 4,
-        "answer": "N",
-        "label": null,
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 95,
-        "row": 6,
-        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
+        "index": 94,
+        "row": 6,
+        "col": 4,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 95,
+        "row": 6,
+        "col": 5,
+        "answer": "O",
+        "label": "33",
+        "type": 1,
+        "is_block": false
+      },
+      {
         "index": 96,
         "row": 6,
         "col": 6,
-        "answer": "S",
-        "label": "32",
+        "answer": "L",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -894,8 +894,8 @@
         "index": 97,
         "row": 6,
         "col": 7,
-        "answer": "C",
-        "label": "33",
+        "answer": "D",
+        "label": "34",
         "type": 1,
         "is_block": false
       },
@@ -903,8 +903,8 @@
         "index": 98,
         "row": 6,
         "col": 8,
-        "answer": "A",
-        "label": null,
+        "answer": "E",
+        "label": "35",
         "type": 1,
         "is_block": false
       },
@@ -912,35 +912,35 @@
         "index": 99,
         "row": 6,
         "col": 9,
-        "answer": "R",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 100,
         "row": 6,
         "col": 10,
-        "answer": null,
-        "label": null,
+        "answer": "H",
+        "label": "36",
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 101,
         "row": 6,
         "col": 11,
-        "answer": null,
+        "answer": "A",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 102,
         "row": 6,
         "col": 12,
-        "answer": "Y",
-        "label": "34",
+        "answer": "I",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -948,8 +948,8 @@
         "index": 103,
         "row": 6,
         "col": 13,
-        "answer": "R",
-        "label": "35",
+        "answer": "F",
+        "label": "37",
         "type": 1,
         "is_block": false
       },
@@ -957,8 +957,8 @@
         "index": 104,
         "row": 6,
         "col": 14,
-        "answer": "S",
-        "label": "36",
+        "answer": "A",
+        "label": "38",
         "type": 1,
         "is_block": false
       }
@@ -968,8 +968,8 @@
         "index": 105,
         "row": 7,
         "col": 0,
-        "answer": "C",
-        "label": "37",
+        "answer": "P",
+        "label": "39",
         "type": 1,
         "is_block": false
       },
@@ -977,7 +977,7 @@
         "index": 106,
         "row": 7,
         "col": 1,
-        "answer": "L",
+        "answer": "U",
         "label": null,
         "type": 1,
         "is_block": false
@@ -986,7 +986,7 @@
         "index": 107,
         "row": 7,
         "col": 2,
-        "answer": "I",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -995,8 +995,8 @@
         "index": 108,
         "row": 7,
         "col": 3,
-        "answer": "C",
-        "label": null,
+        "answer": "T",
+        "label": "40",
         "type": 1,
         "is_block": false
       },
@@ -1004,8 +1004,8 @@
         "index": 109,
         "row": 7,
         "col": 4,
-        "answer": "K",
-        "label": null,
+        "answer": "I",
+        "label": "41",
         "type": 1,
         "is_block": false
       },
@@ -1013,8 +1013,8 @@
         "index": 110,
         "row": 7,
         "col": 5,
-        "answer": "I",
-        "label": "38",
+        "answer": "N",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1022,7 +1022,7 @@
         "index": 111,
         "row": 7,
         "col": 6,
-        "answer": "T",
+        "answer": "G",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1031,7 +1031,7 @@
         "index": 112,
         "row": 7,
         "col": 7,
-        "answer": "O",
+        "answer": "I",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1040,7 +1040,7 @@
         "index": 113,
         "row": 7,
         "col": 8,
-        "answer": "R",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1049,8 +1049,8 @@
         "index": 114,
         "row": 7,
         "col": 9,
-        "answer": "T",
-        "label": null,
+        "answer": "M",
+        "label": "42",
         "type": 1,
         "is_block": false
       },
@@ -1059,7 +1059,7 @@
         "row": 7,
         "col": 10,
         "answer": "I",
-        "label": "39",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1067,8 +1067,8 @@
         "index": 116,
         "row": 7,
         "col": 11,
-        "answer": "C",
-        "label": "40",
+        "answer": "L",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1076,7 +1076,7 @@
         "index": 117,
         "row": 7,
         "col": 12,
-        "answer": "K",
+        "answer": "D",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1085,7 +1085,7 @@
         "index": 118,
         "row": 7,
         "col": 13,
-        "answer": "E",
+        "answer": "L",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1094,7 +1094,7 @@
         "index": 119,
         "row": 7,
         "col": 14,
-        "answer": "T",
+        "answer": "Y",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1105,8 +1105,8 @@
         "index": 120,
         "row": 8,
         "col": 0,
-        "answer": "A",
-        "label": "41",
+        "answer": "T",
+        "label": "43",
         "type": 1,
         "is_block": false
       },
@@ -1114,7 +1114,7 @@
         "index": 121,
         "row": 8,
         "col": 1,
-        "answer": "L",
+        "answer": "O",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1123,7 +1123,7 @@
         "index": 122,
         "row": 8,
         "col": 2,
-        "answer": "P",
+        "answer": "W",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1132,35 +1132,35 @@
         "index": 123,
         "row": 8,
         "col": 3,
-        "answer": null,
+        "answer": "E",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 124,
         "row": 8,
         "col": 4,
+        "answer": "D",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 125,
+        "row": 8,
+        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
-        "index": 125,
-        "row": 8,
-        "col": 5,
-        "answer": "H",
-        "label": "42",
-        "type": 1,
-        "is_block": false
-      },
-      {
         "index": 126,
         "row": 8,
         "col": 6,
-        "answer": "U",
-        "label": null,
+        "answer": "A",
+        "label": "44",
         "type": 1,
         "is_block": false
       },
@@ -1177,7 +1177,7 @@
         "index": 128,
         "row": 8,
         "col": 8,
-        "answer": "E",
+        "answer": "U",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1186,35 +1186,35 @@
         "index": 129,
         "row": 8,
         "col": 9,
-        "answer": null,
-        "label": null,
-        "type": 1,
-        "is_block": true
-      },
-      {
-        "index": 130,
-        "row": 8,
-        "col": 10,
-        "answer": "M",
-        "label": "43",
-        "type": 1,
-        "is_block": false
-      },
-      {
-        "index": 131,
-        "row": 8,
-        "col": 11,
         "answer": "A",
         "label": null,
         "type": 1,
         "is_block": false
       },
       {
+        "index": 130,
+        "row": 8,
+        "col": 10,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
+        "index": 131,
+        "row": 8,
+        "col": 11,
+        "answer": null,
+        "label": null,
+        "type": 1,
+        "is_block": true
+      },
+      {
         "index": 132,
         "row": 8,
         "col": 12,
-        "answer": "I",
-        "label": null,
+        "answer": "E",
+        "label": "45",
         "type": 1,
         "is_block": false
       },
@@ -1222,7 +1222,7 @@
         "index": 133,
         "row": 8,
         "col": 13,
-        "answer": "N",
+        "answer": "Y",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1260,8 +1260,8 @@
         "index": 137,
         "row": 9,
         "col": 2,
-        "answer": "S",
-        "label": "44",
+        "answer": "I",
+        "label": "46",
         "type": 1,
         "is_block": false
       },
@@ -1269,8 +1269,8 @@
         "index": 138,
         "row": 9,
         "col": 3,
-        "answer": "A",
-        "label": "45",
+        "answer": "N",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1278,8 +1278,8 @@
         "index": 139,
         "row": 9,
         "col": 4,
-        "answer": "T",
-        "label": "46",
+        "answer": "I",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1287,8 +1287,8 @@
         "index": 140,
         "row": 9,
         "col": 5,
-        "answer": "O",
-        "label": null,
+        "answer": "T",
+        "label": "47",
         "type": 1,
         "is_block": false
       },
@@ -1296,10 +1296,10 @@
         "index": 141,
         "row": 9,
         "col": 6,
-        "answer": "N",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 142,
@@ -1314,17 +1314,17 @@
         "index": 143,
         "row": 9,
         "col": 8,
-        "answer": null,
-        "label": null,
+        "answer": "D",
+        "label": "48",
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 144,
         "row": 9,
         "col": 9,
-        "answer": "M",
-        "label": "47",
+        "answer": "R",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1332,8 +1332,8 @@
         "index": 145,
         "row": 9,
         "col": 10,
-        "answer": "O",
-        "label": null,
+        "answer": "A",
+        "label": "49",
         "type": 1,
         "is_block": false
       },
@@ -1341,8 +1341,8 @@
         "index": 146,
         "row": 9,
         "col": 11,
-        "answer": "P",
-        "label": null,
+        "answer": "B",
+        "label": "50",
         "type": 1,
         "is_block": false
       },
@@ -1350,28 +1350,28 @@
         "index": 147,
         "row": 9,
         "col": 12,
-        "answer": "T",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 148,
         "row": 9,
         "col": 13,
-        "answer": "O",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 149,
         "row": 9,
         "col": 14,
-        "answer": "P",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       }
     ],
     [
@@ -1379,8 +1379,8 @@
         "index": 150,
         "row": 10,
         "col": 0,
-        "answer": "P",
-        "label": "48",
+        "answer": "G",
+        "label": "51",
         "type": 1,
         "is_block": false
       },
@@ -1388,8 +1388,8 @@
         "index": 151,
         "row": 10,
         "col": 1,
-        "answer": "I",
-        "label": "49",
+        "answer": "E",
+        "label": "52",
         "type": 1,
         "is_block": false
       },
@@ -1397,7 +1397,7 @@
         "index": 152,
         "row": 10,
         "col": 2,
-        "answer": "C",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1406,7 +1406,7 @@
         "index": 153,
         "row": 10,
         "col": 3,
-        "answer": "K",
+        "answer": "S",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1415,7 +1415,7 @@
         "index": 154,
         "row": 10,
         "col": 4,
-        "answer": "U",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1424,7 +1424,7 @@
         "index": 155,
         "row": 10,
         "col": 5,
-        "answer": "P",
+        "answer": "H",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1433,8 +1433,8 @@
         "index": 156,
         "row": 10,
         "col": 6,
-        "answer": "S",
-        "label": null,
+        "answer": "E",
+        "label": "53",
         "type": 1,
         "is_block": false
       },
@@ -1442,8 +1442,8 @@
         "index": 157,
         "row": 10,
         "col": 7,
-        "answer": "T",
-        "label": "50",
+        "answer": "L",
+        "label": "54",
         "type": 1,
         "is_block": false
       },
@@ -1451,8 +1451,8 @@
         "index": 158,
         "row": 10,
         "col": 8,
-        "answer": "I",
-        "label": "51",
+        "answer": "E",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1460,7 +1460,7 @@
         "index": 159,
         "row": 10,
         "col": 9,
-        "answer": "C",
+        "answer": "A",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1469,7 +1469,7 @@
         "index": 160,
         "row": 10,
         "col": 10,
-        "answer": "K",
+        "answer": "D",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1478,7 +1478,7 @@
         "index": 161,
         "row": 10,
         "col": 11,
-        "answer": "S",
+        "answer": "O",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1487,19 +1487,19 @@
         "index": 162,
         "row": 10,
         "col": 12,
-        "answer": null,
-        "label": null,
+        "answer": "U",
+        "label": "55",
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 163,
         "row": 10,
         "col": 13,
-        "answer": null,
-        "label": null,
+        "answer": "T",
+        "label": "56",
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 164,
@@ -1516,8 +1516,8 @@
         "index": 165,
         "row": 11,
         "col": 0,
-        "answer": "A",
-        "label": "52",
+        "answer": "E",
+        "label": "57",
         "type": 1,
         "is_block": false
       },
@@ -1525,7 +1525,7 @@
         "index": 166,
         "row": 11,
         "col": 1,
-        "answer": "D",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1534,7 +1534,7 @@
         "index": 167,
         "row": 11,
         "col": 2,
-        "answer": "L",
+        "answer": "S",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1543,17 +1543,17 @@
         "index": 168,
         "row": 11,
         "col": 3,
-        "answer": "I",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 169,
         "row": 11,
         "col": 4,
-        "answer": "B",
-        "label": null,
+        "answer": "A",
+        "label": "58",
         "type": 1,
         "is_block": false
       },
@@ -1561,26 +1561,26 @@
         "index": 170,
         "row": 11,
         "col": 5,
-        "answer": null,
+        "answer": "X",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 171,
         "row": 11,
         "col": 6,
-        "answer": null,
+        "answer": "L",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 172,
         "row": 11,
         "col": 7,
         "answer": "E",
-        "label": "53",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1588,44 +1588,44 @@
         "index": 173,
         "row": 11,
         "col": 8,
-        "answer": "T",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 174,
         "row": 11,
         "col": 9,
-        "answer": "A",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 175,
         "row": 11,
         "col": 10,
-        "answer": null,
-        "label": null,
+        "answer": "D",
+        "label": "59",
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 176,
         "row": 11,
         "col": 11,
-        "answer": null,
+        "answer": "O",
         "label": null,
         "type": 1,
-        "is_block": true
+        "is_block": false
       },
       {
         "index": 177,
         "row": 11,
         "col": 12,
-        "answer": "W",
-        "label": "54",
+        "answer": "N",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1633,8 +1633,8 @@
         "index": 178,
         "row": 11,
         "col": 13,
-        "answer": "A",
-        "label": "55",
+        "answer": "N",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1642,8 +1642,8 @@
         "index": 179,
         "row": 11,
         "col": 14,
-        "answer": "S",
-        "label": "56",
+        "answer": "E",
+        "label": "60",
         "type": 1,
         "is_block": false
       }
@@ -1653,8 +1653,8 @@
         "index": 180,
         "row": 12,
         "col": 0,
-        "answer": "D",
-        "label": "57",
+        "answer": "I",
+        "label": "61",
         "type": 1,
         "is_block": false
       },
@@ -1662,7 +1662,7 @@
         "index": 181,
         "row": 12,
         "col": 1,
-        "answer": "E",
+        "answer": "H",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1671,7 +1671,7 @@
         "index": 182,
         "row": 12,
         "col": 2,
-        "answer": "A",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1680,8 +1680,8 @@
         "index": 183,
         "row": 12,
         "col": 3,
-        "answer": "N",
-        "label": null,
+        "answer": "A",
+        "label": "62",
         "type": 1,
         "is_block": false
       },
@@ -1689,26 +1689,26 @@
         "index": 184,
         "row": 12,
         "col": 4,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 185,
+        "row": 12,
+        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
-        "index": 185,
-        "row": 12,
-        "col": 5,
-        "answer": "G",
-        "label": "58",
-        "type": 1,
-        "is_block": false
-      },
-      {
         "index": 186,
         "row": 12,
         "col": 6,
-        "answer": "E",
-        "label": "59",
+        "answer": "T",
+        "label": "63",
         "type": 1,
         "is_block": false
       },
@@ -1716,7 +1716,7 @@
         "index": 187,
         "row": 12,
         "col": 7,
-        "answer": "T",
+        "answer": "A",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1725,8 +1725,8 @@
         "index": 188,
         "row": 12,
         "col": 8,
-        "answer": "S",
-        "label": null,
+        "answer": "K",
+        "label": "64",
         "type": 1,
         "is_block": false
       },
@@ -1734,8 +1734,8 @@
         "index": 189,
         "row": 12,
         "col": 9,
-        "answer": "T",
-        "label": null,
+        "answer": "E",
+        "label": "65",
         "type": 1,
         "is_block": false
       },
@@ -1743,8 +1743,8 @@
         "index": 190,
         "row": 12,
         "col": 10,
-        "answer": "H",
-        "label": "60",
+        "answer": "S",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1752,8 +1752,8 @@
         "index": 191,
         "row": 12,
         "col": 11,
-        "answer": "E",
-        "label": "61",
+        "answer": "A",
+        "label": null,
         "type": 1,
         "is_block": false
       },
@@ -1761,7 +1761,7 @@
         "index": 192,
         "row": 12,
         "col": 12,
-        "answer": "I",
+        "answer": "B",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1770,7 +1770,7 @@
         "index": 193,
         "row": 12,
         "col": 13,
-        "answer": "C",
+        "answer": "O",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1779,7 +1779,7 @@
         "index": 194,
         "row": 12,
         "col": 14,
-        "answer": "K",
+        "answer": "W",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1790,8 +1790,8 @@
         "index": 195,
         "row": 13,
         "col": 0,
-        "answer": "M",
-        "label": "62",
+        "answer": "C",
+        "label": "66",
         "type": 1,
         "is_block": false
       },
@@ -1808,7 +1808,7 @@
         "index": 197,
         "row": 13,
         "col": 2,
-        "answer": "S",
+        "answer": "N",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1826,26 +1826,26 @@
         "index": 199,
         "row": 13,
         "col": 4,
+        "answer": "O",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 200,
+        "row": 13,
+        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
-        "index": 200,
-        "row": 13,
-        "col": 5,
-        "answer": "P",
-        "label": "63",
-        "type": 1,
-        "is_block": false
-      },
-      {
         "index": 201,
         "row": 13,
         "col": 6,
-        "answer": "R",
-        "label": null,
+        "answer": "O",
+        "label": "67",
         "type": 1,
         "is_block": false
       },
@@ -1853,7 +1853,7 @@
         "index": 202,
         "row": 13,
         "col": 7,
-        "answer": "O",
+        "answer": "V",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1862,7 +1862,7 @@
         "index": 203,
         "row": 13,
         "col": 8,
-        "answer": "M",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1871,26 +1871,26 @@
         "index": 204,
         "row": 13,
         "col": 9,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 205,
+        "row": 13,
+        "col": 10,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
-        "index": 205,
-        "row": 13,
-        "col": 10,
-        "answer": "B",
-        "label": "64",
-        "type": 1,
-        "is_block": false
-      },
-      {
         "index": 206,
         "row": 13,
         "col": 11,
-        "answer": "E",
-        "label": null,
+        "answer": "T",
+        "label": "68",
         "type": 1,
         "is_block": false
       },
@@ -1898,7 +1898,7 @@
         "index": 207,
         "row": 13,
         "col": 12,
-        "answer": "L",
+        "answer": "O",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1907,7 +1907,7 @@
         "index": 208,
         "row": 13,
         "col": 13,
-        "answer": "A",
+        "answer": "T",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1916,7 +1916,7 @@
         "index": 209,
         "row": 13,
         "col": 14,
-        "answer": "Y",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1927,8 +1927,8 @@
         "index": 210,
         "row": 14,
         "col": 0,
-        "answer": "A",
-        "label": "65",
+        "answer": "O",
+        "label": "69",
         "type": 1,
         "is_block": false
       },
@@ -1936,7 +1936,7 @@
         "index": 211,
         "row": 14,
         "col": 1,
-        "answer": "L",
+        "answer": "N",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1945,7 +1945,7 @@
         "index": 212,
         "row": 14,
         "col": 2,
-        "answer": "S",
+        "answer": "D",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1954,7 +1954,7 @@
         "index": 213,
         "row": 14,
         "col": 3,
-        "answer": "O",
+        "answer": "V",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1963,26 +1963,26 @@
         "index": 214,
         "row": 14,
         "col": 4,
+        "answer": "D",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 215,
+        "row": 14,
+        "col": 5,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
-        "index": 215,
-        "row": 14,
-        "col": 5,
-        "answer": "S",
-        "label": "66",
-        "type": 1,
-        "is_block": false
-      },
-      {
         "index": 216,
         "row": 14,
         "col": 6,
-        "answer": "A",
-        "label": null,
+        "answer": "N",
+        "label": "70",
         "type": 1,
         "is_block": false
       },
@@ -1990,7 +1990,7 @@
         "index": 217,
         "row": 14,
         "col": 7,
-        "answer": "N",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -1999,7 +1999,7 @@
         "index": 218,
         "row": 14,
         "col": 8,
-        "answer": "E",
+        "answer": "A",
         "label": null,
         "type": 1,
         "is_block": false
@@ -2008,35 +2008,35 @@
         "index": 219,
         "row": 14,
         "col": 9,
+        "answer": "R",
+        "label": null,
+        "type": 1,
+        "is_block": false
+      },
+      {
+        "index": 220,
+        "row": 14,
+        "col": 10,
         "answer": null,
         "label": null,
         "type": 1,
         "is_block": true
       },
       {
-        "index": 220,
-        "row": 14,
-        "col": 10,
-        "answer": "O",
-        "label": "67",
-        "type": 1,
-        "is_block": false
-      },
-      {
         "index": 221,
         "row": 14,
         "col": 11,
-        "answer": "L",
+        "answer": null,
         "label": null,
         "type": 1,
-        "is_block": false
+        "is_block": true
       },
       {
         "index": 222,
         "row": 14,
         "col": 12,
-        "answer": "D",
-        "label": null,
+        "answer": "X",
+        "label": "71",
         "type": 1,
         "is_block": false
       },
@@ -2044,7 +2044,7 @@
         "index": 223,
         "row": 14,
         "col": 13,
-        "answer": "I",
+        "answer": "E",
         "label": null,
         "type": 1,
         "is_block": false
@@ -2053,7 +2053,7 @@
         "index": 224,
         "row": 14,
         "col": 14,
-        "answer": "E",
+        "answer": "S",
         "label": null,
         "type": 1,
         "is_block": false
@@ -2064,32 +2064,31 @@
     "across": [
       {
         "number": 1,
-        "clue": "\"The ___ is clear!\"",
-        "answer": "COAST",
+        "clue": "Chatter away",
+        "answer": "YAP",
         "cells": [
           0,
           1,
-          2,
-          3,
-          4
+          2
         ]
       },
       {
-        "number": 6,
-        "clue": "\"Mamma Mia\" group",
-        "answer": "ABBA",
+        "number": 4,
+        "clue": "Directive on an octagon",
+        "answer": "STOP",
         "cells": [
+          5,
           6,
           7,
-          8,
-          9
+          8
         ]
       },
       {
-        "number": 10,
-        "clue": "Spaces, as between teeth",
-        "answer": "GAPS",
+        "number": 8,
+        "clue": "Turns to mush",
+        "answer": "MELTS",
         "cells": [
+          10,
           11,
           12,
           13,
@@ -2097,33 +2096,33 @@
         ]
       },
       {
-        "number": 14,
-        "clue": "Author Joyce Carol ___",
-        "answer": "OATES",
+        "number": 13,
+        "clue": "Send out",
+        "answer": "EMIT",
         "cells": [
           15,
           16,
           17,
-          18,
-          19
+          18
         ]
       },
       {
         "number": 15,
-        "clue": "Devices for keyless entry",
-        "answer": "FOBS",
+        "clue": "Common GPS setting",
+        "answer": "HOME",
         "cells": [
+          20,
           21,
           22,
-          23,
-          24
+          23
         ]
       },
       {
         "number": 16,
-        "clue": "Amo, amas, ___",
-        "answer": "AMAT",
+        "clue": "Keep from happening",
+        "answer": "AVERT",
         "cells": [
+          25,
           26,
           27,
           28,
@@ -2132,8 +2131,8 @@
       },
       {
         "number": 17,
-        "clue": "\"Sleepless in Seattle\" or \"Legally Blonde,\" informally",
-        "answer": "CHICKFLICK",
+        "clue": "Kleenex?",
+        "answer": "TEARSHEET",
         "cells": [
           30,
           31,
@@ -2143,15 +2142,15 @@
           35,
           36,
           37,
-          38,
-          39
+          38
         ]
       },
       {
         "number": 19,
-        "clue": "Actress Dunham or Waithe",
-        "answer": "LENA",
+        "clue": "Correct, as a hitch",
+        "answer": "RETIE",
         "cells": [
+          40,
           41,
           42,
           43,
@@ -2160,41 +2159,44 @@
       },
       {
         "number": 20,
-        "clue": "Call from an ump",
-        "answer": "OUT",
+        "clue": "Navel type",
+        "answer": "INNIE",
         "cells": [
           45,
           46,
-          47
+          47,
+          48,
+          49
         ]
       },
       {
         "number": 21,
-        "clue": "Group of connected PCs",
-        "answer": "LAN",
+        "clue": "Fashion model Hadid",
+        "answer": "GIGI",
         "cells": [
-          50,
-          51,
-          52
+          52,
+          53,
+          54,
+          55
         ]
       },
       {
-        "number": 22,
-        "clue": "Like some columns and bonds",
-        "answer": "IONIC",
+        "number": 23,
+        "clue": "Prez with a famous \"like\" button",
+        "answer": "IKE",
         "cells": [
-          55,
-          56,
           57,
           58,
           59
         ]
       },
       {
-        "number": 23,
-        "clue": "Methodical way for something to be built",
-        "answer": "BRICKBYBRICK",
+        "number": 24,
+        "clue": "Important female deer?",
+        "answer": "DOESTHATMATTER",
         "cells": [
+          61,
+          62,
           63,
           64,
           65,
@@ -2210,24 +2212,21 @@
         ]
       },
       {
-        "number": 27,
-        "clue": "\"This place is fire\"",
-        "answer": "ITSLIT",
+        "number": 28,
+        "clue": "Purchase at Foot Locker",
+        "answer": "SHOE",
         "cells": [
-          75,
-          76,
-          77,
           78,
           79,
-          80
+          80,
+          81
         ]
       },
       {
-        "number": 30,
-        "clue": "Sidney who directed \"12 Angry Men\" and \"The Wiz\"",
-        "answer": "LUMET",
+        "number": 29,
+        "clue": "Big name in laptops",
+        "answer": "ACER",
         "cells": [
-          83,
           84,
           85,
           86,
@@ -2235,42 +2234,42 @@
         ]
       },
       {
-        "number": 31,
-        "clue": "Japanese camera giant",
-        "answer": "NIKON",
+        "number": 30,
+        "clue": "Coding pioneer Lovelace",
+        "answer": "ADA",
         "cells": [
           90,
           91,
-          92,
-          93,
-          94
+          92
         ]
       },
       {
-        "number": 32,
-        "clue": "\"The Lion King\" villain",
-        "answer": "SCAR",
+        "number": 33,
+        "clue": "Shoppe description",
+        "answer": "OLDE",
         "cells": [
+          95,
           96,
           97,
-          98,
-          99
+          98
         ]
       },
       {
-        "number": 34,
-        "clue": "Soph., jr. and sr.",
-        "answer": "YRS",
+        "number": 36,
+        "clue": "Eastern Mediterranean port",
+        "answer": "HAIFA",
         "cells": [
+          100,
+          101,
           102,
           103,
           104
         ]
       },
       {
-        "number": 37,
-        "clue": "Slogan encouraging the use of seatbelts",
-        "answer": "CLICKITORTICKET",
+        "number": 39,
+        "clue": "Soft touch on a golf course green?",
+        "answer": "PUTTINGITMILDLY",
         "cells": [
           105,
           106,
@@ -2290,67 +2289,64 @@
         ]
       },
       {
-        "number": 41,
-        "clue": "Swiss peak",
-        "answer": "ALP",
+        "number": 43,
+        "clue": "Like a broken-down car, typically",
+        "answer": "TOWED",
         "cells": [
           120,
           121,
-          122
+          122,
+          123,
+          124
         ]
       },
       {
-        "number": 42,
-        "clue": "Enormous",
-        "answer": "HUGE",
+        "number": 44,
+        "clue": "Contents of un r\u00edo",
+        "answer": "AGUA",
         "cells": [
-          125,
           126,
           127,
-          128
+          128,
+          129
         ]
       },
       {
-        "number": 43,
-        "clue": "New England state with the slogan \"The Way Life Should Be\"",
-        "answer": "MAINE",
+        "number": 45,
+        "clue": "Pupil's place",
+        "answer": "EYE",
         "cells": [
-          130,
-          131,
           132,
           133,
           134
         ]
       },
       {
-        "number": 44,
-        "clue": "Used, as a chair",
-        "answer": "SATON",
+        "number": 46,
+        "clue": "Still competitive",
+        "answer": "INIT",
         "cells": [
           137,
           138,
           139,
-          140,
-          141
-        ]
-      },
-      {
-        "number": 47,
-        "clue": "Shaggy hairstyle",
-        "answer": "MOPTOP",
-        "cells": [
-          144,
-          145,
-          146,
-          147,
-          148,
-          149
+          140
         ]
       },
       {
         "number": 48,
-        "clue": "Simple game requiring steady hands",
-        "answer": "PICKUPSTICKS",
+        "clue": "Not very bright",
+        "answer": "DRAB",
+        "cells": [
+          143,
+          144,
+          145,
+          146
+        ]
+      },
+      {
+        "number": 51,
+        "clue": "Prepares for a dog walk?",
+        "answer": "GETSTHELEADOUT",
         "cells": [
           150,
           151,
@@ -2363,58 +2359,61 @@
           158,
           159,
           160,
-          161
+          161,
+          162,
+          163
         ]
       },
       {
-        "number": 52,
-        "clue": "Improvise, as a speech",
-        "answer": "ADLIB",
+        "number": 57,
+        "clue": "\"Project Hail Mary\" beings, in brief",
+        "answer": "ETS",
         "cells": [
           165,
           166,
-          167,
-          168,
-          169
+          167
         ]
       },
       {
-        "number": 53,
-        "clue": "When a plane is due, for short",
-        "answer": "ETA",
+        "number": 58,
+        "clue": "Semi supporter",
+        "answer": "AXLE",
         "cells": [
-          172,
-          173,
-          174
+          169,
+          170,
+          171,
+          172
         ]
       },
       {
-        "number": 54,
-        "clue": "Used to be",
-        "answer": "WAS",
+        "number": 59,
+        "clue": "Poet John who wrote \"Love built on beauty, soon as beauty, dies\"",
+        "answer": "DONNE",
         "cells": [
+          175,
+          176,
           177,
           178,
           179
         ]
       },
       {
-        "number": 57,
-        "clue": "College figure",
-        "answer": "DEAN",
+        "number": 61,
+        "clue": "\"Word has it \u2026\"",
+        "answer": "IHEAR",
         "cells": [
           180,
           181,
           182,
-          183
+          183,
+          184
         ]
       },
       {
-        "number": 58,
-        "clue": "Suddenly feels repulsed by a romantic partner \u2026 or a hint to 17-, 23-, 37- and 48-Across",
-        "answer": "GETSTHEICK",
+        "number": 63,
+        "clue": "Prepares to shoot like Cupid?",
+        "answer": "TAKESABOW",
         "cells": [
-          185,
           186,
           187,
           188,
@@ -2427,33 +2426,33 @@
         ]
       },
       {
-        "number": 62,
-        "clue": "Pole on a sailboat",
-        "answer": "MAST",
+        "number": 66,
+        "clue": "Division of an epic poem",
+        "answer": "CANTO",
         "cells": [
           195,
           196,
           197,
-          198
+          198,
+          199
         ]
       },
       {
-        "number": 63,
-        "clue": "Tradition for many high school seniors",
-        "answer": "PROM",
+        "number": 67,
+        "clue": "One side of many a sports bet",
+        "answer": "OVER",
         "cells": [
-          200,
           201,
           202,
-          203
+          203,
+          204
         ]
       },
       {
-        "number": 64,
-        "clue": "Fasten, as a ship's rope",
-        "answer": "BELAY",
+        "number": 68,
+        "clue": "Handy promotional gift",
+        "answer": "TOTE",
         "cells": [
-          205,
           206,
           207,
           208,
@@ -2461,34 +2460,33 @@
         ]
       },
       {
-        "number": 65,
-        "clue": "In addition",
-        "answer": "ALSO",
+        "number": 69,
+        "clue": "Like some movies borrowed from the library",
+        "answer": "ONDVD",
         "cells": [
           210,
           211,
           212,
-          213
+          213,
+          214
         ]
       },
       {
-        "number": 66,
-        "clue": "Levelheaded",
-        "answer": "SANE",
+        "number": 70,
+        "clue": "Close",
+        "answer": "NEAR",
         "cells": [
-          215,
           216,
           217,
-          218
+          218,
+          219
         ]
       },
       {
-        "number": 67,
-        "clue": "\"Goodie\" on classic radio",
-        "answer": "OLDIE",
+        "number": 71,
+        "clue": "Crosses (out)",
+        "answer": "XES",
         "cells": [
-          220,
-          221,
           222,
           223,
           224
@@ -2498,8 +2496,8 @@
     "down": [
       {
         "number": 1,
-        "clue": "2017 Pixar film set in Mexico",
-        "answer": "COCO",
+        "clue": "Fantastic Himalayan sight",
+        "answer": "YETI",
         "cells": [
           0,
           15,
@@ -2509,62 +2507,52 @@
       },
       {
         "number": 2,
-        "clue": "Third-largest Hawaiian island",
-        "answer": "OAHU",
+        "clue": "Correct",
+        "answer": "AMEND",
         "cells": [
           1,
           16,
           31,
-          46
+          46,
+          61
         ]
       },
       {
         "number": 3,
-        "clue": "Going ___ (fighting)",
-        "answer": "ATIT",
+        "clue": "Thelonious Monk's instrument",
+        "answer": "PIANO",
         "cells": [
           2,
           17,
           32,
-          47
+          47,
+          62
         ]
       },
       {
         "number": 4,
-        "clue": "Part of a min.",
-        "answer": "SEC",
+        "clue": "\"Keep it down!\"",
+        "answer": "SHH",
         "cells": [
-          3,
-          18,
-          33
+          5,
+          20,
+          35
         ]
       },
       {
         "number": 5,
-        "clue": "Chiding sound",
-        "answer": "TSK",
+        "clue": "Tester of water temperature, maybe",
+        "answer": "TOE",
         "cells": [
-          4,
-          19,
-          34
+          6,
+          21,
+          36
         ]
       },
       {
         "number": 6,
-        "clue": "Insurance company whose mascot is a duck",
-        "answer": "AFLAC",
-        "cells": [
-          6,
-          21,
-          36,
-          51,
-          66
-        ]
-      },
-      {
-        "number": 7,
-        "clue": "Sound effect for a bop on the head",
-        "answer": "BOINK",
+        "clue": "Luxury watch brand",
+        "answer": "OMEGA",
         "cells": [
           7,
           22,
@@ -2574,42 +2562,46 @@
         ]
       },
       {
-        "number": 8,
-        "clue": "Eng. channel",
-        "answer": "BBC",
+        "number": 7,
+        "clue": "___ four (\"The Great British Baking Show\" creation)",
+        "answer": "PETIT",
         "cells": [
           8,
           23,
-          38
+          38,
+          53,
+          68
+        ]
+      },
+      {
+        "number": 8,
+        "clue": "Band at a quincea\u00f1era, perhaps",
+        "answer": "MARIACHI",
+        "cells": [
+          10,
+          25,
+          40,
+          55,
+          70,
+          85,
+          100,
+          115
         ]
       },
       {
         "number": 9,
-        "clue": "Request",
-        "answer": "ASK",
+        "clue": "First mother",
+        "answer": "EVE",
         "cells": [
-          9,
-          24,
-          39
+          11,
+          26,
+          41
         ]
       },
       {
         "number": 10,
-        "clue": "Aplenty",
-        "answer": "GALORE",
-        "cells": [
-          11,
-          26,
-          41,
-          56,
-          71,
-          86
-        ]
-      },
-      {
-        "number": 11,
-        "clue": "Bag of hotel room freebies, say",
-        "answer": "AMENITYKIT",
+        "clue": "Exuberant cry at a craps table",
+        "answer": "LETITRIDE",
         "cells": [
           12,
           27,
@@ -2619,14 +2611,13 @@
           87,
           102,
           117,
-          132,
-          147
+          132
         ]
       },
       {
-        "number": 12,
-        "clue": "Feel a suddenly overwhelming fear",
-        "answer": "PANIC",
+        "number": 11,
+        "clue": "Early wheels",
+        "answer": "TRIKE",
         "cells": [
           13,
           28,
@@ -2636,9 +2627,9 @@
         ]
       },
       {
-        "number": 13,
-        "clue": "Serving of pancakes",
-        "answer": "STACK",
+        "number": 12,
+        "clue": "Be in the driver's seat",
+        "answer": "STEER",
         "cells": [
           14,
           29,
@@ -2648,99 +2639,97 @@
         ]
       },
       {
-        "number": 18,
-        "clue": "Move like a fairy",
-        "answer": "FLIT",
+        "number": 14,
+        "clue": "Ventures",
+        "answer": "TRIES",
         "cells": [
-          35,
-          50,
-          65,
-          80
+          18,
+          33,
+          48,
+          63,
+          78
+        ]
+      },
+      {
+        "number": 18,
+        "clue": "Informal get-together",
+        "answer": "SESH",
+        "cells": [
+          34,
+          49,
+          64,
+          79
         ]
       },
       {
         "number": 22,
-        "clue": "Tech giant founded in 1911",
-        "answer": "IBM",
+        "clue": "\"Today\" rival, in brief",
+        "answer": "GMA",
         "cells": [
-          55,
-          70,
-          85
-        ]
-      },
-      {
-        "number": 23,
-        "clue": "Voting group",
-        "answer": "BLOC",
-        "cells": [
-          63,
-          78,
-          93,
-          108
-        ]
-      },
-      {
-        "number": 24,
-        "clue": "Skating locale",
-        "answer": "RINK",
-        "cells": [
-          64,
-          79,
-          94,
-          109
+          54,
+          69,
+          84
         ]
       },
       {
         "number": 25,
-        "clue": "Play loudly, as from a speaker",
-        "answer": "BLARE",
+        "clue": "Animated figure",
+        "answer": "TOON",
         "cells": [
-          68,
-          83,
-          98,
-          113,
-          128
+          65,
+          80,
+          95,
+          110
         ]
       },
       {
         "number": 26,
-        "clue": "Traditional circular dwelling",
-        "answer": "YURT",
+        "clue": "___ Hufflepuff (co-founder of Hogwarts)",
+        "answer": "HELGA",
         "cells": [
-          69,
-          84,
-          99,
-          114
+          66,
+          81,
+          96,
+          111,
+          126
         ]
       },
       {
         "number": 27,
-        "clue": "Ancient Peruvian",
-        "answer": "INCA",
+        "clue": "Color akin to turquoise",
+        "answer": "TEAL",
         "cells": [
-          75,
+          71,
+          86,
+          101,
+          116
+        ]
+      },
+      {
+        "number": 30,
+        "clue": "Appropriate",
+        "answer": "APT",
+        "cells": [
           90,
           105,
           120
         ]
       },
       {
-        "number": 28,
-        "clue": "Cash drawer",
-        "answer": "TILL",
+        "number": 31,
+        "clue": "Bert and Ernie or Chip \u2018n Dale",
+        "answer": "DUO",
         "cells": [
-          76,
           91,
           106,
           121
         ]
       },
       {
-        "number": 29,
-        "clue": "Plays hooky",
-        "answer": "SKIPSCLASS",
+        "number": 32,
+        "clue": "Having no clue what to do",
+        "answer": "ATWITSEND",
         "cells": [
-          77,
           92,
           107,
           122,
@@ -2753,21 +2742,9 @@
         ]
       },
       {
-        "number": 32,
-        "clue": "Shocks into silence",
-        "answer": "STUNS",
-        "cells": [
-          96,
-          111,
-          126,
-          141,
-          156
-        ]
-      },
-      {
-        "number": 33,
-        "clue": "Part of a gearwheel",
-        "answer": "COG",
+        "number": 34,
+        "clue": "\"Get what I'm sayin'?\"",
+        "answer": "DIG",
         "cells": [
           97,
           112,
@@ -2776,97 +2753,110 @@
       },
       {
         "number": 35,
-        "clue": "Nevada city near Lake Tahoe",
-        "answer": "RENO",
+        "clue": "Finger workout that may involve pedals",
+        "answer": "ETUDE",
         "cells": [
-          103,
-          118,
-          133,
-          148
+          98,
+          113,
+          128,
+          143,
+          158
         ]
       },
       {
-        "number": 36,
-        "clue": "Bit of a staircase",
-        "answer": "STEP",
+        "number": 37,
+        "clue": "Target of a web entrapment",
+        "answer": "FLY",
         "cells": [
-          104,
-          119,
-          134,
-          149
+          103,
+          118,
+          133
         ]
       },
       {
         "number": 38,
-        "clue": "Flapjack franchise",
-        "answer": "IHOP",
+        "clue": "Word repeated to a captain",
+        "answer": "AYE",
         "cells": [
-          110,
-          125,
-          140,
-          155
-        ]
-      },
-      {
-        "number": 39,
-        "clue": "Reassurance after a loud crash, say",
-        "answer": "IMOK",
-        "cells": [
-          115,
-          130,
-          145,
-          160
+          104,
+          119,
+          134
         ]
       },
       {
         "number": 40,
-        "clue": "Puts a limit on",
-        "answer": "CAPS",
+        "clue": "\"Train tracks\" or \"dimes,\" in poker slang",
+        "answer": "TENS",
         "cells": [
-          116,
-          131,
-          146,
-          161
-        ]
-      },
-      {
-        "number": 45,
-        "clue": "Resembling",
-        "answer": "AKINTO",
-        "cells": [
+          108,
+          123,
           138,
-          153,
-          168,
-          183,
-          198,
-          213
+          153
         ]
       },
       {
-        "number": 46,
-        "clue": "Spot for three men in a nursery rhyme",
-        "answer": "TUB",
+        "number": 41,
+        "clue": "Team competition held every March",
+        "answer": "IDITAROD",
         "cells": [
+          109,
+          124,
           139,
           154,
-          169
+          169,
+          184,
+          199,
+          214
+        ]
+      },
+      {
+        "number": 42,
+        "clue": "Actress Kate of \"Fantastic Four\"",
+        "answer": "MARA",
+        "cells": [
+          114,
+          129,
+          144,
+          159
         ]
       },
       {
         "number": 47,
-        "clue": "Exam for a future doc",
-        "answer": "MCAT",
+        "clue": "Text that might generate an \"np\" reply",
+        "answer": "THX",
         "cells": [
-          144,
-          159,
-          174,
-          189
+          140,
+          155,
+          170
         ]
       },
       {
-        "number": 48,
-        "clue": "Culinary personality Lakshmi",
-        "answer": "PADMA",
+        "number": 49,
+        "clue": "Puts on",
+        "answer": "ADDS",
+        "cells": [
+          145,
+          160,
+          175,
+          190
+        ]
+      },
+      {
+        "number": 50,
+        "clue": "Heckle, as an umpire",
+        "answer": "BOOAT",
+        "cells": [
+          146,
+          161,
+          176,
+          191,
+          206
+        ]
+      },
+      {
+        "number": 51,
+        "clue": "Progressive rival",
+        "answer": "GEICO",
         "cells": [
           150,
           165,
@@ -2876,9 +2866,9 @@
         ]
       },
       {
-        "number": 49,
-        "clue": "Best imaginable",
-        "answer": "IDEAL",
+        "number": 52,
+        "clue": "Movie director Coen",
+        "answer": "ETHAN",
         "cells": [
           151,
           166,
@@ -2888,9 +2878,21 @@
         ]
       },
       {
-        "number": 50,
-        "clue": "Wyoming's Grand ___ National Park",
-        "answer": "TETON",
+        "number": 53,
+        "clue": "Pop star John",
+        "answer": "ELTON",
+        "cells": [
+          156,
+          171,
+          186,
+          201,
+          216
+        ]
+      },
+      {
+        "number": 54,
+        "clue": "Vamoose",
+        "answer": "LEAVE",
         "cells": [
           157,
           172,
@@ -2900,22 +2902,11 @@
         ]
       },
       {
-        "number": 51,
-        "clue": "\"Hi, you know who this is\"",
-        "answer": "ITSME",
+        "number": 55,
+        "clue": "Open, as a gift",
+        "answer": "UNBOX",
         "cells": [
-          158,
-          173,
-          188,
-          203,
-          218
-        ]
-      },
-      {
-        "number": 54,
-        "clue": "Undomesticated",
-        "answer": "WILD",
-        "cells": [
+          162,
           177,
           192,
           207,
@@ -2923,10 +2914,11 @@
         ]
       },
       {
-        "number": 55,
-        "clue": "Smoothie \"superfood\"",
-        "answer": "ACAI",
+        "number": 56,
+        "clue": "Govt.-backed security",
+        "answer": "TNOTE",
         "cells": [
+          163,
           178,
           193,
           208,
@@ -2934,9 +2926,9 @@
         ]
       },
       {
-        "number": 56,
-        "clue": "Scottish terrier breed",
-        "answer": "SKYE",
+        "number": 60,
+        "clue": "Some flock members",
+        "answer": "EWES",
         "cells": [
           179,
           194,
@@ -2945,43 +2937,33 @@
         ]
       },
       {
-        "number": 58,
-        "clue": "Rte. finder",
-        "answer": "GPS",
+        "number": 62,
+        "clue": "Off-road ride, for short",
+        "answer": "ATV",
         "cells": [
-          185,
-          200,
-          215
+          183,
+          198,
+          213
         ]
       },
       {
-        "number": 59,
-        "clue": "Long time in history",
-        "answer": "ERA",
+        "number": 64,
+        "clue": "Mauna ___",
+        "answer": "KEA",
         "cells": [
-          186,
-          201,
-          216
+          188,
+          203,
+          218
         ]
       },
       {
-        "number": 60,
-        "clue": "Network for \"Succession\" and \"The Wire\"",
-        "answer": "HBO",
+        "number": 65,
+        "clue": "\"To ___ is human, but it feels divine\" (line attributed to Mae West)",
+        "answer": "ERR",
         "cells": [
-          190,
-          205,
-          220
-        ]
-      },
-      {
-        "number": 61,
-        "clue": "Slithery fish",
-        "answer": "EEL",
-        "cells": [
-          191,
-          206,
-          221
+          189,
+          204,
+          219
         ]
       }
     ]
