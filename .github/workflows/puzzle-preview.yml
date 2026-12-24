@@ -10,7 +10,7 @@ on:
       - requirements.txt
       - scraper.py
   schedule:
-    - cron: '17 7 * * *'
+    - cron: '0 0 * * *'
       timezone: America/New_York
   workflow_dispatch:
 
