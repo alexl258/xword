@@ -170,9 +170,18 @@
     }
 
     #board {
+      position: relative;
       display: grid;
       border: 2px solid #1a1a1a;
       width: fit-content;
+    }
+
+    .board-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
     }
 
     .cell {
@@ -475,7 +484,7 @@
     hiddenInput.addEventListener("input", () => {
       if (!state.focus) return;
       const { row, col } = state.focus;
-      if (getCellEl(row, col)?.dataset.locked === "true") { hiddenInput.value = ""; return; }
+      if (!isPlayableCell(getCell(row, col)) || getCellEl(row, col)?.dataset.locked === "true") { hiddenInput.value = ""; return; }
       const val = hiddenInput.value.replace(/[^a-zA-Z]/g, "").slice(-1).toUpperCase();
       hiddenInput.value = "";
       if (!val) return;
@@ -524,7 +533,7 @@
       });
       buildBoard();
       buildClues();
-      const firstCell = puzzle.grid.flat().find(cell => !cell.is_block);
+      const firstCell = puzzle.grid.flat().find(isPlayableCell);
       state.focus = firstCell ? { row: firstCell.row, col: firstCell.col } : { row: 0, col: 0 };
       state.direction = "across";
       updateHighlights();
@@ -547,7 +556,8 @@
         if (cell.type === 2) el.classList.add("shaded");
         el.dataset.row = cell.row;
         el.dataset.col = cell.col;
-        if (!cell.is_block) {
+        if (!cell.is_block && !isPlayableCell(cell)) el.style.cursor = "default";
+        if (isPlayableCell(cell)) {
           if (cell.label) {
             const lbl = document.createElement("span");
             lbl.className = "cell-label";
@@ -570,6 +580,13 @@
         }
         board.appendChild(el);
       }));
+      if (puzzle.overlay) {
+        const overlay = document.createElement("img");
+        overlay.className = "board-overlay";
+        overlay.src = puzzle.overlay;
+        overlay.alt = "Puzzle artwork";
+        board.appendChild(overlay);
+      }
     }
 
     function getCellValue(row, col) { return getCellEl(row, col)?.querySelector(".cell-letter")?.textContent ?? ""; }
@@ -584,11 +601,12 @@
       });
       checkComplete();
     }
+    function isPlayableCell(cell) { return !!cell && !cell.is_block && !!cell.answer; }
     function getCell(row, col) { return puzzle.grid[row]?.[col] ?? null; }
     function getCellEl(row, col) { return document.querySelector(`.cell[data-row="${row}"][data-col="${col}"]`); }
 
     function focusCell(row, col, dir, fromTap = false) {
-      if (!getCell(row, col) || getCell(row, col).is_block) return;
+      if (!isPlayableCell(getCell(row, col))) return;
       state.focus = { row, col };
       state.direction = dir ?? state.direction;
       updateHighlights();
@@ -636,7 +654,7 @@
       const currentPos = clue.cells.indexOf(row * cols + col);
       for (let i = currentPos + 1; i < clue.cells.length; i++) {
         const r = Math.floor(clue.cells[i] / cols), c = clue.cells[i] % cols;
-        if (getCellValue(r, c) === "") { focusCell(r, c); return; }
+        if (isPlayableCell(getCell(r, c)) && getCellValue(r, c) === "") { focusCell(r, c); return; }
       }
       cycleClue(1, true);
     }
@@ -647,7 +665,7 @@
       let r = row + dr, c = col + dc;
       while (r >= 0 && r < rows && c >= 0 && c < cols) {
         const cell = getCell(r, c);
-        if (cell && !cell.is_block) { focusCell(r, c); return { row: r, col: c }; }
+        if (isPlayableCell(cell)) { focusCell(r, c); return { row: r, col: c }; }
         r += dr; c += dc;
       }
       const list = [...puzzle.clues.across, ...puzzle.clues.down];
@@ -656,7 +674,8 @@
       if (idx === 0) return null;
       const prev = list[idx - 1];
       if (!prev) return null;
-      const lastCell = prev.cells[prev.cells.length - 1];
+      const lastCell = prev.cells.findLast(ci => isPlayableCell(getCell(Math.floor(ci / cols), ci % cols)));
+      if (lastCell === undefined) return null;
       state.direction = puzzle.clues.across.includes(prev) ? "across" : "down";
       const previousRow = Math.floor(lastCell / cols), previousCol = lastCell % cols;
       focusCell(previousRow, previousCol);
@@ -668,7 +687,7 @@
       const { rows, cols } = puzzle.size;
       while (r >= 0 && r < rows && c >= 0 && c < cols) {
         const cell = getCell(r, c);
-        if (cell && !cell.is_block) { focusCell(r, c); return; }
+        if (isPlayableCell(cell)) { focusCell(r, c); return; }
         r += dr; c += dc;
       }
     }
@@ -682,7 +701,9 @@
         const nextDir = puzzle.clues.across.includes(next) ? "across" : "down";
         if (skipFilled && isClueFilled(next)) continue;
         const { cols } = puzzle.size;
-        const targetCell = next.cells.find(ci => getCellValue(Math.floor(ci / cols), ci % cols) === "") ?? next.cells[0];
+        const playableCells = next.cells.filter(ci => isPlayableCell(getCell(Math.floor(ci / cols), ci % cols)));
+        const targetCell = playableCells.find(ci => getCellValue(Math.floor(ci / cols), ci % cols) === "") ?? playableCells[0];
+        if (targetCell === undefined) continue;
         state.direction = nextDir;
         focusCell(Math.floor(targetCell / puzzle.size.cols), targetCell % puzzle.size.cols);
         return;
@@ -698,7 +719,8 @@
           li.dataset.num = clue.number;
           li.innerHTML = `<span class="num">${clue.number}</span>${clue.clue}`;
           li.addEventListener("click", () => {
-            const firstCell = clue.cells[0];
+            const firstCell = clue.cells.find(ci => isPlayableCell(getCell(Math.floor(ci / puzzle.size.cols), ci % puzzle.size.cols)));
+            if (firstCell === undefined) return;
             state.direction = dir;
             focusCell(Math.floor(firstCell / puzzle.size.cols), firstCell % puzzle.size.cols, dir, true);
           });
@@ -709,7 +731,10 @@
 
     function isClueFilled(clue) {
       const { cols } = puzzle.size;
-      return clue.cells.every(idx => getCellValue(Math.floor(idx / cols), idx % cols) !== "");
+      return clue.cells.every(idx => {
+        const row = Math.floor(idx / cols), col = idx % cols;
+        return getCellValue(row, col) !== "" || getCell(row, col).answer === "";
+      });
     }
 
     function markClueCompleted(clue, dir) {
@@ -719,7 +744,7 @@
 
     function checkComplete() {
       const cells = puzzle.grid.flat().filter(cell => !cell.is_block);
-      const allFilled = cells.every(cell => getCellValue(cell.row, cell.col) !== "");
+      const allFilled = cells.every(cell => getCellValue(cell.row, cell.col) !== "" || cell.answer === "");
       const allCorrect = cells.every(cell => getCellValue(cell.row, cell.col).toUpperCase() === cell.answer);
       if (allCorrect) {
         state.focus = null;
@@ -733,7 +758,7 @@
 
     function revealCell(row, col) {
       const cell = getCell(row, col);
-      if (!cell || cell.is_block) return;
+      if (!isPlayableCell(cell)) return;
       setCellValue(row, col, cell.answer);
       const el = getCellEl(row, col);
       el.classList.remove("incorrect");
@@ -749,7 +774,7 @@
 
     function checkCell(row, col) {
       const cell = getCell(row, col);
-      if (!cell || cell.is_block) return;
+      if (!isPlayableCell(cell)) return;
       const val = getCellValue(row, col);
       if (!val) return;
       const el = getCellEl(row, col);

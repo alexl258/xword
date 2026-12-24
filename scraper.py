@@ -44,6 +44,9 @@ def parse(api_data: dict) -> dict:
     dims = body["dimensions"]
     raw_cells = body["cells"]
     raw_clues = body["clues"]
+    # Some themed squares deliberately have no answer (a blank is valid).
+    # Clue membership, rather than an answer field, identifies playable cells.
+    playable_cells = {i for clue in raw_clues for i in clue["cells"]}
 
     cells = []
     for i, cell in enumerate(raw_cells):
@@ -51,10 +54,10 @@ def parse(api_data: dict) -> dict:
             "index": i,
             "row": i // dims["width"],
             "col": i % dims["width"],
-            "answer": cell.get("answer"),
+            "answer": cell.get("answer", "" if i in playable_cells else None),
             "label": cell.get("label"),
             "type": cell.get("type", 1),
-            "is_block": "answer" not in cell,
+            "is_block": i not in playable_cells and "answer" not in cell,
         })
 
     grid = [[None] * dims["width"] for _ in range(dims["height"])]
@@ -72,11 +75,18 @@ def parse(api_data: dict) -> dict:
             "cells": clue["cells"],
         })
 
-    return {
+    result = {
         "size": {"rows": dims["height"], "cols": dims["width"]},
         "grid": grid,
         "clues": clues,
     }
+    # Overlay references are one-based indexes into the puzzle's assets.
+    # The transparent image spans the whole grid, including themed squares.
+    overlay_index = body.get("overlays", {}).get("beforeStart")
+    assets = api_data.get("assets", [])
+    if isinstance(overlay_index, int) and 1 <= overlay_index <= len(assets):
+        result["overlay"] = assets[overlay_index - 1]["uri"]
+    return result
 
 
 async def scrape_one(page, name: str, url: str) -> dict | None:
