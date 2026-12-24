@@ -1,6 +1,14 @@
 name: Build local puzzle preview
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/puzzle-preview.yml
+      - .github/scripts/validate_preview.py
+      - index.html
+      - requirements.txt
+      - scraper.py
   schedule:
     - cron: '17 7 * * *'
       timezone: America/New_York
