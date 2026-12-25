@@ -12,6 +12,9 @@ on:
   schedule:
     - cron: '0 0 * * *'
       timezone: America/New_York
+    # Also trigger away from the top of the hour, when GitHub can drop runs.
+    - cron: '7 0 * * *'
+      timezone: America/New_York
   workflow_dispatch:
 
 permissions:
